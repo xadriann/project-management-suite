@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `pm-case-solver`, `project-situation-diagnosis`, `delivery-recovery-plan`, `stakeholder-strategy`, `team-management`, `conflict-management`, `client-account-management`, `communication-planning`, `executive-briefing`.
 This skill normally acts as an entry point or standalone capability.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Selected skill path, Integrated diagnosis, Recommended answer/plan, Next-step menu.
+- It avoids this skill's top failure modes: Calling many skills without a reason, Answering as a generic PM assistant without route selection, Mixing academic prose and operational action plan without the user asking for both.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

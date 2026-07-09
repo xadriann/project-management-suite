@@ -1,7 +1,7 @@
 {
   "name": "project-management-suite-v2",
-  "version": "0.4.1",
-  "description": "Project Management Suite V2 with expert playbooks, evaluation cases, expert coverage validation, and pm-assistant orchestration.",
+  "version": "0.4.2",
+  "description": "Project Management Suite V2 with expert playbooks, expert answer rubrics, evaluation cases, coverage validation, and pm-assistant orchestration.",
   "author": {
     "name": "Xabs"
   },
@@ -9,7 +9,7 @@
   "interface": {
     "displayName": "Project Management Suite V2",
     "shortDescription": "Expert PM skills with pm-assistant orchestration.",
-    "longDescription": "Project Management Suite V2 contains expert-level skills for project and account management across waterfall, agile, hybrid delivery, governance, stakeholder strategy, team and conflict management, quality, risks, recovery, communication, and executive briefing. Each skill includes a specialist expert playbook, with validation and evaluation cases to protect expert behavior.",
+    "longDescription": "Project Management Suite V2 contains expert-level skills for project and account management across waterfall, agile, hybrid delivery, governance, stakeholder strategy, team and conflict management, quality, risks, recovery, communication, and executive briefing. Each skill includes a specialist expert playbook and answer rubric, with validation and evaluation cases to protect expert behavior.",
     "developerName": "Xabs",
     "category": "Productivity",
     "capabilities": [

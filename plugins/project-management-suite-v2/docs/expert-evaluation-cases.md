@@ -1,6 +1,6 @@
 # Expert Evaluation Cases
 
-Use these prompts to forward-test whether the V2 skills behave like specialists rather than generic PM assistants. A good answer should use the routed skill's expert playbook, cite case facts, make trade-offs explicit, and produce the requested artifact.
+Use these prompts to forward-test whether the V2 skills behave like specialists rather than generic PM assistants. Score outputs with `expert-quality-rubric.md`. A good answer should use the routed skill's expert playbook, cite case facts, make trade-offs explicit, and produce the requested artifact.
 
 ## Case 1: Academic ERP Conflict And CFO Resistance
 

@@ -96,3 +96,10 @@ The V2 core is the canonical skill list requested by the user. The main orchestr
 - Added `scripts/validate_expert_skills.py` to enforce expert structure, playbook depth, metadata, canonical names, and valid skill references.
 - Added `docs/expert-evaluation-cases.md` with forward-test prompts for orchestration, academic cases, project closure, recovery, account risk, agile metrics, and escalation.
 - Bumped plugin version to `0.4.1`.
+
+## Expert Rubric Pass
+
+- Added `docs/expert-quality-rubric.md` to score whether outputs behave like expert answers.
+- Added `## Expert Answer Rubric` to every skill playbook.
+- Hardened `scripts/validate_expert_skills.py` to require the global rubric, evaluation cases, and per-skill expert-answer rubrics.
+- Bumped plugin version to `0.4.2`.

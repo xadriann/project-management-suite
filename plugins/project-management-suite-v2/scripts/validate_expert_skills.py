@@ -21,6 +21,8 @@ except ImportError as exc:  # pragma: no cover - local environment guard
 PLUGIN_ROOT = Path(__file__).resolve().parents[1]
 SKILLS_DIR = PLUGIN_ROOT / "skills"
 CALL_MAP = PLUGIN_ROOT / "docs" / "skill-call-map.md"
+EXPERT_RUBRIC = PLUGIN_ROOT / "docs" / "expert-quality-rubric.md"
+EVALUATION_CASES = PLUGIN_ROOT / "docs" / "expert-evaluation-cases.md"
 
 REQUIRED_SKILL_SECTIONS = [
     "## Expert Role",
@@ -38,6 +40,7 @@ REQUIRED_PLAYBOOK_SECTIONS = [
     "## Artifact Contract",
     "## Red Flags",
     "## Coordination",
+    "## Expert Answer Rubric",
     "## Response Standard",
 ]
 
@@ -145,6 +148,38 @@ def validate() -> list[str]:
             if f"## {name}\n" not in call_map_text:
                 errors.append(f"Call map missing section for {name}")
 
+    if not EXPERT_RUBRIC.exists():
+        errors.append("docs/expert-quality-rubric.md is missing")
+    else:
+        rubric_text = EXPERT_RUBRIC.read_text(encoding="utf-8")
+        for required in [
+            "## Pass Criteria",
+            "## Fail Criteria",
+            "## Scoring",
+            "## Forward-Test Protocol",
+        ]:
+            if required not in rubric_text:
+                errors.append(f"expert-quality-rubric.md missing {required}")
+
+    if not EVALUATION_CASES.exists():
+        errors.append("docs/expert-evaluation-cases.md is missing")
+    else:
+        cases_text = EVALUATION_CASES.read_text(encoding="utf-8")
+        case_count = len(re.findall(r"(?m)^## Case ", cases_text))
+        if case_count < 6:
+            errors.append("expert-evaluation-cases.md must include at least 6 cases")
+        for name in [
+            "pm-assistant",
+            "pm-case-solver",
+            "project-closure",
+            "delivery-recovery-plan",
+            "client-account-management",
+            "agile-metrics",
+            "escalation-management",
+        ]:
+            if f"`{name}`" not in cases_text and f"`${name}`" not in cases_text:
+                errors.append(f"expert-evaluation-cases.md does not exercise {name}")
+
     for skill_dir in skill_dirs:
         name = skill_dir.name
         skill_md = skill_dir / "SKILL.md"
@@ -194,6 +229,7 @@ def validate() -> list[str]:
                 ("## Expert Methods", 3),
                 ("## Artifact Contract", 3),
                 ("## Red Flags", 3),
+                ("## Expert Answer Rubric", 5),
             ]:
                 if bullet_count(section_text(playbook_text, section)) < minimum:
                     errors.append(f"{name}: {section} needs at least {minimum} bullets")

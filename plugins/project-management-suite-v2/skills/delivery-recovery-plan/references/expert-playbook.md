@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-situation-diagnosis`, `schedule-cost-baseline`, `risk-issue-action-management`, `stakeholder-strategy`, `communication-planning`, `escalation-management`.
 This skill may be called by: `pm-assistant`, `schedule-cost-baseline`, `agile-metrics`, `pm-audit`, `project-situation-diagnosis`, `risk-issue-action-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Recovery diagnosis, 48-hour stabilization plan, Recovery roadmap, Weekly control model.
+- It avoids this skill's top failure modes: Recovery plan without governance change, Promise recovery without scope/resource trade-off, No executive decision on constraints.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `risk-issue-action-management`, `escalation-management`, `project-status-reporting`.
 This skill may be called by: `project-charter`, `project-planning`, `project-status-reporting`, `waterfall-initiation`, `schedule-cost-baseline`, `procurement-vendor-management`, `program-management`, `pm-audit`, `risk-issue-action-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: RAID log, Risk response plan, Issue register, Escalation candidates.
+- It avoids this skill's top failure modes: No owner or due date, Risks listed after they have already become issues, Low-priority noise hiding critical exposure.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

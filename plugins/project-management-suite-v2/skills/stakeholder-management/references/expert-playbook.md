@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `stakeholder-strategy`, `communication-planning`, `client-account-management`.
 This skill may be called by: `project-charter`, `change-control`, `waterfall-initiation`, `quality-acceptance-management`, `agile-product-discovery`, `sprint-review-demo`, `release-planning`, `stakeholder-strategy`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Stakeholder register, Power-interest map, Engagement plan, Communication needs matrix.
+- It avoids this skill's top failure modes: A name list with no action, Ignoring informal influencers, Treating all stakeholders with the same cadence.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

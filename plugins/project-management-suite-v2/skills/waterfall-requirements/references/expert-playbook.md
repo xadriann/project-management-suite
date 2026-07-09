@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `business-it-alignment`, `quality-management`, `change-control`, `wbs-scope-management`.
 This skill may be called by: `business-it-alignment`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Requirements register, Acceptance criteria, Traceability matrix, Validation questions.
+- It avoids this skill's top failure modes: Ambiguous requirements entering build, No business validation owner, Acceptance criteria written as implementation tasks.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

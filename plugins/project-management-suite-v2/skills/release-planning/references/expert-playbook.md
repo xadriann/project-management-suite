@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `product-backlog-management`, `agile-metrics`, `stakeholder-management`, `change-control`.
 This skill may be called by: `agile-product-discovery`, `product-backlog-management`, `sprint-review-demo`, `hybrid-project-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Release plan, Scope/date trade-off, Dependency map, Rollout readiness.
+- It avoids this skill's top failure modes: Promised date without capacity evidence, No rollback/support plan, Release scope not tied to outcome.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

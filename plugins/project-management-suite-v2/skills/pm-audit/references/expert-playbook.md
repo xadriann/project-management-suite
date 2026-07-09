@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-situation-diagnosis`, `delivery-recovery-plan`, `project-governance`, `risk-issue-management`, `quality-management`, `stakeholder-strategy`.
 This skill normally acts as an entry point or standalone capability.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Audit findings, Severity ranking, Control gaps, Improvement plan.
+- It avoids this skill's top failure modes: Generic maturity advice without evidence, Findings not tied to impact, No owner for corrective actions.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

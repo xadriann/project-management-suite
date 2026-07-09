@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-charter`, `project-governance`, `stakeholder-management`, `risk-issue-management`.
 This skill normally acts as an entry point or standalone capability.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Initiation package, Business case outline, Phase-gate map, Initial governance.
+- It avoids this skill's top failure modes: Detailed schedule before scope authorization, No phase-gate authority, Predictive method used despite unresolved discovery.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

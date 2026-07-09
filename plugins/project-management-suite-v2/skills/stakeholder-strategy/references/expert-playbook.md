@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `stakeholder-management`, `communication-planning`, `escalation-management`, `executive-briefing`.
 This skill may be called by: `pm-assistant`, `pm-case-solver`, `stakeholder-management`, `pm-audit`, `project-situation-diagnosis`, `client-account-management`, `expectation-management`, `communication-planning`, `meeting-facilitation`, `scope-pressure-management`, `delivery-recovery-plan`, `business-it-alignment`, `change-adoption-management`, `account-growth-opportunities`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Influence map, Resistance strategy, Stakeholder messages, Engagement plan.
+- It avoids this skill's top failure modes: Resistance dismissed as irrational, Same message for every stakeholder, Public confrontation of high-power resistor.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

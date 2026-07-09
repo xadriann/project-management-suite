@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `risk-issue-management`, `project-status-reporting`, `delivery-recovery-plan`.
 This skill may be called by: `project-planning`, `wbs-scope-management`, `hybrid-project-management`, `delivery-recovery-plan`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Schedule baseline, Cost baseline, Critical path view, Variance analysis.
+- It avoids this skill's top failure modes: Delay reported without critical path impact, Budget status without forecast, No reserve or contingency logic.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

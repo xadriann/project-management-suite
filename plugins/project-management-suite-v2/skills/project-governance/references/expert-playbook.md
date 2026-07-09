@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `decision-management`, `meeting-facilitation`, `project-status-reporting`, `escalation-management`.
 This skill may be called by: `project-charter`, `project-planning`, `waterfall-initiation`, `procurement-vendor-management`, `hybrid-project-management`, `program-management`, `pm-audit`, `escalation-management`, `decision-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Governance model, RACI, Committee cadence, Escalation path.
+- It avoids this skill's top failure modes: Committees that only receive updates, Decision rights unclear, Escalations based on emotion rather than thresholds.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `stakeholder-management`, `project-governance`, `project-planning`, `risk-issue-management`.
 This skill may be called by: `waterfall-initiation`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Project charter, Business case summary, Scope boundaries, Success criteria and approval section.
+- It avoids this skill's top failure modes: Starting detailed planning before authorization, Missing sponsor or approval authority, Objectives that cannot be measured.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

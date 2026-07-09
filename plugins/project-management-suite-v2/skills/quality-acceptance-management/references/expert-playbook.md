@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `quality-management`, `project-closure`, `stakeholder-management`.
 This skill may be called by: `project-closure`, `wbs-scope-management`, `quality-management`, `change-adoption-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Acceptance plan, Gate checklist, Sign-off package, Acceptance exceptions.
+- It avoids this skill's top failure modes: Confusing testing with acceptance, No sign-off authority identified, Conditional acceptance without owner/date.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

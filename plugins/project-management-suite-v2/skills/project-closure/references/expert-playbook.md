@@ -41,6 +41,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `quality-acceptance-management`, `project-status-reporting`, `change-adoption-management`, `client-account-management`.
 This skill may be called by: `pm-case-solver`, `quality-acceptance-management`, `change-adoption-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Closure checklist, Acceptance record, Final performance report, Lessons learned.
+- It avoids this skill's top failure modes: Assuming working system means closed project, No formal acceptance, Team released before knowledge transfer.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

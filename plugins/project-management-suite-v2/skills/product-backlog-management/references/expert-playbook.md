@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `agile-product-discovery`, `scope-pressure-management`, `release-planning`.
 This skill may be called by: `agile-product-discovery`, `sprint-planning`, `sprint-review-demo`, `release-planning`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Refined backlog, User stories, Acceptance criteria, Prioritization rationale.
+- It avoids this skill's top failure modes: Vague stories entering sprint, Priority based only on loudest stakeholder, Acceptance criteria missing or untestable.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

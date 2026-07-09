@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `quality-acceptance-management`, `risk-issue-action-management`, `project-status-reporting`.
 This skill may be called by: `pm-case-solver`, `waterfall-requirements`, `quality-acceptance-management`, `pm-audit`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Quality plan, DoD/acceptance criteria, Defect cause analysis, Improvement actions.
+- It avoids this skill's top failure modes: Quality treated as testing only, No defect root-cause view, Acceptance criteria missing.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

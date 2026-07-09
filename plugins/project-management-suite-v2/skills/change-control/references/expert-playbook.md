@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `scope-pressure-management`, `decision-management`, `stakeholder-management`, `communication-planning`.
 This skill may be called by: `waterfall-requirements`, `release-planning`, `hybrid-project-management`, `expectation-management`, `scope-pressure-management`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Change request, Impact analysis, Decision recommendation, Approval record.
+- It avoids this skill's top failure modes: Informal client request treated as approved work, Impact analysis missing quality or risk, No traceability to baseline.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.

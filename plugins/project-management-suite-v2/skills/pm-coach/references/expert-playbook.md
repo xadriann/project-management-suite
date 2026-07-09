@@ -40,6 +40,18 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-leadership-coach`, `communication-planning`, `escalation-management`, `conflict-management`.
 This skill may be called by: `project-leadership-coach`.
 
+## Expert Answer Rubric
+
+A response using this skill should pass these checks:
+
+- It names the specific situation type before recommending actions.
+- It uses case facts or explicit assumptions as evidence.
+- It explains why the selected method fits better than plausible alternatives.
+- It produces the requested artifact rather than generic advice.
+- It makes the next decision, owner, or follow-up visible when action is required.
+- It includes or deliberately adapts the core artifact elements: Coaching diagnosis, Recommended stance, Conversation script, Next move.
+- It avoids this skill's top failure modes: PM trying to absorb impossible constraints, Avoided escalation causing hidden risk, Over-scripted language that does not fit authority.
+
 ## Response Standard
 
 - Anchor every recommendation in the user's facts or stated assumptions.
