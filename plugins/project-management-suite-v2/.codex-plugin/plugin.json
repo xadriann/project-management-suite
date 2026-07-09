@@ -1,0 +1,28 @@
+{
+  "name": "project-management-suite-v2",
+  "version": "0.2.0",
+  "description": "A clean V2 rebuild of the Project Management Suite, focused on fewer, stronger project, account, stakeholder, and leadership skills.",
+  "author": {
+    "name": "Xabs"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Management Suite V2",
+    "shortDescription": "Clean V2 rebuild for project and account management.",
+    "longDescription": "Project Management Suite V2 is a clean rebuild designed around realistic project/account situations, academic case answers, stakeholder strategy, team/conflict handling, executive communication, and final humanized writing.",
+    "developerName": "Xabs",
+    "category": "Productivity",
+    "capabilities": [
+      "Planning",
+      "Analysis",
+      "Writing",
+      "Coaching"
+    ],
+    "defaultPrompt": [
+      "Analyze this project situation and recommend the right next move.",
+      "Turn this PM case into a strong academic answer.",
+      "Prepare a client-ready message for this project/account situation."
+    ],
+    "brandColor": "#214E8A"
+  }
+}
