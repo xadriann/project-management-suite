@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Management"
+  short_description: "Decision brief and PM guidance"
+  default_prompt: "Use $decision-management to create a decision brief for this situation."

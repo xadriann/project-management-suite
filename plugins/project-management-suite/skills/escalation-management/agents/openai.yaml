@@ -1,0 +1,4 @@
+interface:
+  display_name: "Escalation Management"
+  short_description: "Escalation brief and PM guidance"
+  default_prompt: "Use $escalation-management to create a escalation brief for this situation."

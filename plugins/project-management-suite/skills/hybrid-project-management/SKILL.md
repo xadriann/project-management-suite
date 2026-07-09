@@ -17,7 +17,36 @@ description: "Combine waterfall and agile through predictive phases, iterative e
 
 Combine waterfall and agile through predictive phases, iterative execution, executive reporting, and change control.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Separate predictive elements from iterative elements.
+- Define how agile teams report into waterfall governance without losing useful agility.
+- Align phase gates, sprint/release cadence, change control, and executive reporting.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Which parts require formal baseline and which can iterate?
+- What contract or governance constraints exist?
+- How do sprint outputs map to phase gates and executive milestones?
+
+## Concrete Outputs
+
+- Hybrid operating model
+- Cadence map
+- Reporting model
+- Change-control adaptation
+
+## Avoid / Do Not
+
+- Do not use hybrid as a vague label; define exactly what is predictive and what is iterative.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Combine waterfall and agile through predictive phases, iterative execution, executive reporting, and change control.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Combine waterfall and agile through predictive phases, iterative execution, exec
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Combine waterfall and agile through predictive phases, iterative execution, executive reporting, and change control.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `hybrid-project-management` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Coordination model
 - Executive brief
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Combine waterfall and agile through predictive phases, iterative execution, executive reporting, and change control.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

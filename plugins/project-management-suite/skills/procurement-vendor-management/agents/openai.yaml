@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procurement Vendor Management"
+  short_description: "RFP/RFQ outline and PM guidance"
+  default_prompt: "Use $procurement-vendor-management to create a rfp/rfq outline for this situation."

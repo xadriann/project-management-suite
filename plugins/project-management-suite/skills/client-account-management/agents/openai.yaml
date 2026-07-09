@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client Account Management"
+  short_description: "Account health view and PM guidance"
+  default_prompt: "Use $client-account-management to create a account health view for this situation."

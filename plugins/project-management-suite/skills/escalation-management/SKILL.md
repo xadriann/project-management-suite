@@ -17,7 +17,36 @@ description: "Decide when, how, and to whom to escalate. Prepare escalation cont
 
 Decide when, how, and to whom to escalate. Prepare escalation context, impact, options, recommendation, and required decision.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Decide whether escalation is needed based on authority, impact, urgency, and failed prior actions.
+- Identify the right escalation level and decision owner.
+- Prepare a concise escalation with context, impact, options, recommendation, and deadline.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What decision cannot be made at the current level?
+- What has already been attempted?
+- What happens if the escalation is delayed?
+
+## Concrete Outputs
+
+- Escalation brief
+- Decision ask
+- Options and recommendation
+- Follow-up plan
+
+## Avoid / Do Not
+
+- Do not escalate emotion; escalate decisions, impacts, and options.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Decide when, how, and to whom to escalate. Prepare escalation context, impact, options, recommendation, and required decision.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Decide when, how, and to whom to escalate. Prepare escalation context, impact, o
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Decide when, how, and to whom to escalate. Prepare escalation context, impact, options, recommendation, and required decision.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `escalation-management` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Decide when, how, and to whom to escalate. Prepare escalation context, impact, options, recommendation, and required decision.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

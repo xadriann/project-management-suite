@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprint Planning"
+  short_description: "Sprint goal and PM guidance"
+  default_prompt: "Use $sprint-planning to create a sprint goal for this situation."

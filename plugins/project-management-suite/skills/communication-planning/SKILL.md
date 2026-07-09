@@ -17,7 +17,36 @@ description: "Design project and account communications: committees, status repo
 
 Design project and account communications: committees, status reports, stakeholder messages, delicate emails, executive narratives, and bad-news management.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Define audience, purpose, message, channel, timing, and desired action.
+- Adapt message structure for executive, client, team, sponsor, vendor, or academic audience.
+- Draft communication with facts, impact, options, recommendation, and next step.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Who is the audience and what must they do after reading/listening?
+- What facts are safe and necessary to share?
+- What tone is needed: firm, conciliatory, executive, technical, or academic?
+
+## Concrete Outputs
+
+- Communication plan
+- Email/message draft
+- Talking points
+- Audience-specific narrative
+
+## Avoid / Do Not
+
+- Do not write messages before clarifying audience and decision ask.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Design project and account communications: committees, status reports, stakeholder messages, delicate emails, executive narratives, and bad-news management.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Design project and account communications: committees, status reports, stakehold
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Design project and account communications: committees, status reports, stakeholder messages, delicate emails, executive narratives, and bad-news management.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `communication-planning` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Design project and account communications: committees, status reports, stakeholder messages, delicate emails, executive narratives, and bad-news management.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

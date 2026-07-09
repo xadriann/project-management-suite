@@ -1,0 +1,4 @@
+interface:
+  display_name: "Risk Issue Management"
+  short_description: "RAID log and PM guidance workflows"
+  default_prompt: "Use $risk-issue-management to create a raid log for this situation."

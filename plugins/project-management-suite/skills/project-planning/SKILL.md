@@ -17,7 +17,38 @@ description: "Turn objectives into deliverables, milestones, dependencies, a hig
 
 Turn objectives into deliverables, milestones, dependencies, a high-level schedule, and an execution plan.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Turn scope into deliverables, milestones, dependencies, and workstreams.
+- Identify sequencing, resource constraints, external dependencies, and decision gates.
+- Create a plan that can be tracked, not just a narrative timeline.
+- Flag planning assumptions that require validation before baseline approval.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What are the major deliverables and acceptance points?
+- Which dependencies can delay the critical path?
+- What resources or approvals constrain the plan?
+- What planning uncertainty remains unresolved?
+
+## Concrete Outputs
+
+- High-level plan
+- Milestone map
+- Dependency log
+- Planning assumptions
+
+## Avoid / Do Not
+
+- Do not mix planning with change control; changes to approved baselines need change-control.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Turn objectives into deliverables, milestones, dependencies, a high-level schedule, and an execution plan.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +57,7 @@ Turn objectives into deliverables, milestones, dependencies, a high-level schedu
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Turn objectives into deliverables, milestones, dependencies, a high-level schedule, and an execution plan.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +66,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `project-planning` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Relevant project-management artifact
 - Control criteria
@@ -54,6 +76,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Turn objectives into deliverables, milestones, dependencies, a high-level schedule, and an execution plan.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

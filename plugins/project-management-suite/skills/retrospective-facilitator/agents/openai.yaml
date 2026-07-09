@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retrospective Facilitator"
+  short_description: "Retro agenda and PM guidance"
+  default_prompt: "Use $retrospective-facilitator to create a retro agenda for this situation."

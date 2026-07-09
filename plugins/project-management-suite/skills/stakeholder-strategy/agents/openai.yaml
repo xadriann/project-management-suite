@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Strategy"
+  short_description: "Influence map and PM guidance"
+  default_prompt: "Use $stakeholder-strategy to create a influence map for this situation."

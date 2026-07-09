@@ -17,7 +17,36 @@ description: "Analyze any problematic project or account situation. Identify sym
 
 Analyze any problematic project or account situation. Identify symptoms, likely root cause, actors involved, risks, urgency, and options for action.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Separate visible symptoms from likely root causes.
+- Classify issues by domain: delivery, people, stakeholder, governance, scope, quality, account, vendor, or adoption.
+- Assess urgency, impact, reversibility, and decision ownership.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What changed recently?
+- What is observable versus inferred?
+- What happens if no action is taken this week?
+
+## Concrete Outputs
+
+- Symptom/cause map
+- Domain classification
+- Urgency assessment
+- Options for action
+
+## Avoid / Do Not
+
+- Do not jump to solutions before diagnosing the type of problem.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Analyze any problematic project or account situation. Identify symptoms, likely root cause, actors involved, risks, urgency, and options for action.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Analyze any problematic project or account situation. Identify symptoms, likely 
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Analyze any problematic project or account situation. Identify symptoms, likely root cause, actors involved, risks, urgency, and options for action.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `project-situation-diagnosis` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Analyze any problematic project or account situation. Identify symptoms, likely root cause, actors involved, risks, urgency, and options for action.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

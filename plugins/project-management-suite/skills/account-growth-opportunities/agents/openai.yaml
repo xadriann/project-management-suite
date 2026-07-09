@@ -1,0 +1,4 @@
+interface:
+  display_name: "Account Growth Opportunities"
+  short_description: "Opportunity map and PM guidance"
+  default_prompt: "Use $account-growth-opportunities to create a opportunity map for this situation."

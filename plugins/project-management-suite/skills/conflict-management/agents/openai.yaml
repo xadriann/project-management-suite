@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conflict Management"
+  short_description: "Conflict diagnosis and PM guidance"
+  default_prompt: "Use $conflict-management to create a conflict diagnosis for this situation."

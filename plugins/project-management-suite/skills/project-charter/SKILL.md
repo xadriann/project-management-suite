@@ -17,7 +17,38 @@ description: "Define project vision, objectives, initial scope, stakeholders, co
 
 Define project vision, objectives, initial scope, stakeholders, constraints, assumptions, success criteria, and business case.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Define the business problem, expected benefits, success criteria, and strategic fit.
+- Separate in-scope, out-of-scope, assumptions, constraints, dependencies, and exclusions.
+- Identify sponsor, project manager, key stakeholders, initial governance, and approval authority.
+- Convert vague objectives into measurable outcomes or decision criteria.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What business problem or opportunity justifies the project?
+- Which outcomes must exist for the sponsor to call this successful?
+- What is explicitly out of scope or politically sensitive?
+- Who has authority to approve the charter?
+
+## Concrete Outputs
+
+- Project charter
+- Scope statement
+- Assumptions and constraints
+- Success criteria
+
+## Avoid / Do Not
+
+- Do not create a delivery plan before the project purpose and boundaries are clear.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Define project vision, objectives, initial scope, stakeholders, constraints, assumptions, success criteria, and business case.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +57,7 @@ Define project vision, objectives, initial scope, stakeholders, constraints, ass
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Define project vision, objectives, initial scope, stakeholders, constraints, assumptions, success criteria, and business case.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +66,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `project-charter` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Relevant project-management artifact
 - Control criteria
@@ -54,6 +76,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Define project vision, objectives, initial scope, stakeholders, constraints, assumptions, success criteria, and business case.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

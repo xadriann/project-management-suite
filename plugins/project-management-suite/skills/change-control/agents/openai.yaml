@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Control"
+  short_description: "Change request and PM guidance"
+  default_prompt: "Use $change-control to create a change request for this situation."

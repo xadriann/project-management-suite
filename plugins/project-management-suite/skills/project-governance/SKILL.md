@@ -17,7 +17,39 @@ description: "Design the project governance cadence: committees, roles, RACI, re
 
 Design the project governance cadence: committees, roles, RACI, reporting, decision criteria, and escalation paths.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Define decision forums, cadence, participants, authority, and required inputs/outputs.
+- Create or refine RACI for scope, budget, risk, quality, change, and acceptance decisions.
+- Specify escalation thresholds and decision rights.
+- Connect reporting, RAID, change control, and meeting cadence into one governance model.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Which decisions are stuck or unclear?
+- Who can approve scope, cost, schedule, risk, quality, and changes?
+- What meetings exist, and what decisions do they actually make?
+- What reporting is required for governance to work?
+
+## Concrete Outputs
+
+- Governance model
+- Committee cadence
+- RACI
+- Escalation path
+- Decision flow
+
+## Avoid / Do Not
+
+- Do not create meetings without defining decision authority.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Design the project governance cadence: committees, roles, RACI, reporting, decision criteria, and escalation paths.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +58,7 @@ Design the project governance cadence: committees, roles, RACI, reporting, decis
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Design the project governance cadence: committees, roles, RACI, reporting, decision criteria, and escalation paths.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +67,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `project-governance` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Relevant project-management artifact
 - Control criteria
@@ -54,6 +77,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Design the project governance cadence: committees, roles, RACI, reporting, decision criteria, and escalation paths.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

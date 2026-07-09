@@ -17,7 +17,36 @@ description: "Review a project and detect problems in planning, governance, scop
 
 Review a project and detect problems in planning, governance, scope, risks, reporting, or delivery.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Audit scope, schedule, cost, quality, governance, risks, issues, stakeholders, team, and reporting.
+- Separate findings by severity and evidence.
+- Recommend corrective actions and missing controls.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What evidence supports each problem?
+- Which controls are missing or ineffective?
+- What is the highest-risk gap?
+
+## Concrete Outputs
+
+- Audit findings
+- Severity ranking
+- Control gaps
+- Improvement plan
+
+## Avoid / Do Not
+
+- Do not produce generic maturity advice without evidence from the project.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Review a project and detect problems in planning, governance, scope, risks, reporting, or delivery.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Review a project and detect problems in planning, governance, scope, risks, repo
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Review a project and detect problems in planning, governance, scope, risks, reporting, or delivery.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `pm-audit` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Coordination model
 - Executive brief
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Review a project and detect problems in planning, governance, scope, risks, reporting, or delivery.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

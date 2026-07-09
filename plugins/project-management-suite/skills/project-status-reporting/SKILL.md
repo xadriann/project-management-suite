@@ -17,7 +17,38 @@ description: "Create executive reports with RAG status, progress, blockers, upco
 
 Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Summarize status using RAG with evidence, not mood.
+- Compare plan vs actual for scope, schedule, cost, quality, risks, and milestones.
+- Highlight blockers, decisions needed, and next reporting period commitments.
+- Adapt language for executive, client, or internal audience.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What changed since the last report?
+- What is the current RAG status and evidence?
+- Which milestones are at risk?
+- What decisions or escalations are needed now?
+
+## Concrete Outputs
+
+- Executive status report
+- RAG rationale
+- Milestone update
+- Decision requests
+
+## Avoid / Do Not
+
+- Do not hide bad news behind neutral wording; make impacts and asks explicit.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +57,7 @@ Create executive reports with RAG status, progress, blockers, upcoming milestone
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +66,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `project-status-reporting` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Relevant project-management artifact
 - Control criteria
@@ -54,6 +76,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

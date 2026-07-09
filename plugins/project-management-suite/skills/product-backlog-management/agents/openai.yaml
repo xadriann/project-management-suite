@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Backlog Management"
+  short_description: "Refined backlog and PM guidance"
+  default_prompt: "Use $product-backlog-management to create a refined backlog for this situation."

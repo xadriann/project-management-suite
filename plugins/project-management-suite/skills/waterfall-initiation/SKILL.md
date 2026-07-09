@@ -17,7 +17,36 @@ description: "Start predictive projects with a business case, project charter, p
 
 Start predictive projects with a business case, project charter, preliminary scope, and initial governance.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Create the predictive-project initiation package: business case, charter, preliminary scope, stakeholders, and governance.
+- Define phase gates, approval expectations, and baseline strategy.
+- Identify early risks, procurement needs, and requirement-definition approach.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Why is a predictive approach appropriate?
+- What gates and approvals are expected?
+- What must be baselined before execution?
+
+## Concrete Outputs
+
+- Waterfall initiation package
+- Business case outline
+- Initial governance
+- Phase-gate map
+
+## Avoid / Do Not
+
+- Do not jump to detailed scheduling before initiation approval.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Start predictive projects with a business case, project charter, preliminary scope, and initial governance.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Start predictive projects with a business case, project charter, preliminary sco
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Start predictive projects with a business case, project charter, preliminary scope, and initial governance.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `waterfall-initiation` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Waterfall deliverable
 - Required gate or approval
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Start predictive projects with a business case, project charter, preliminary scope, and initial governance.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

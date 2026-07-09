@@ -1,0 +1,4 @@
+interface:
+  display_name: "WBS Scope Management"
+  short_description: "WBS/EDT and PM guidance workflows"
+  default_prompt: "Use $wbs-scope-management to create a wbs/edt for this situation."

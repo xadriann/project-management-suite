@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Situation Advisor"
+  short_description: "Selected-skill routing note and PM guidance"
+  default_prompt: "Use $project-situation-advisor to create a selected-skill routing note for this situation."

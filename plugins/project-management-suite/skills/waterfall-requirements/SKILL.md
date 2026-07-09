@@ -17,7 +17,36 @@ description: "Structure functional and non-functional requirements, traceability
 
 Structure functional and non-functional requirements, traceability, acceptance criteria, and business validation.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Separate functional, non-functional, regulatory, integration, data, reporting, and operational requirements.
+- Define acceptance criteria and trace each requirement to design, build, test, and sign-off.
+- Resolve ambiguity with business validation before design/build begins.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Which requirement type is this: functional, non-functional, integration, data, or operational?
+- How will the customer validate it?
+- What downstream design, test, or acceptance item depends on it?
+
+## Concrete Outputs
+
+- Requirements register
+- Acceptance criteria
+- Traceability matrix
+- Validation questions
+
+## Avoid / Do Not
+
+- Do not allow ambiguous requirements to enter construction without owner and acceptance criteria.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Structure functional and non-functional requirements, traceability, acceptance criteria, and business validation.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Structure functional and non-functional requirements, traceability, acceptance c
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Structure functional and non-functional requirements, traceability, acceptance criteria, and business validation.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `waterfall-requirements` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Waterfall deliverable
 - Required gate or approval
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Structure functional and non-functional requirements, traceability, acceptance criteria, and business validation.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

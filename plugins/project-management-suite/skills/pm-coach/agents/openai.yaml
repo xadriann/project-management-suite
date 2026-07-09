@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Coach"
+  short_description: "Coaching diagnosis and PM guidance"
+  default_prompt: "Use $pm-coach to create a coaching diagnosis for this situation."

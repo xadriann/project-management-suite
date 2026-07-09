@@ -17,7 +17,39 @@ description: "Main skill for any project or account case, real situation, or pro
 
 Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Classify the request by output mode: academic answer, real operational advice, executive communication, meeting preparation, or final polish.
+- Identify domain signals in the case and select 2-6 specialist skills that materially change the answer.
+- State the selected skills and why before giving the integrated response.
+- Blend specialist outputs into one coherent recommendation instead of pasting separate mini-answers.
+- Offer next-step paths after the answer so the user can move into a checklist, report, meeting, or final submission.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Is this for an academic assignment, a real project decision, a client communication, or an internal working draft?
+- Which part of the situation hurts most right now: delivery, people, stakeholder trust, scope, quality, governance, or account health?
+- What would a good answer let you do immediately after reading it?
+
+## Concrete Outputs
+
+- Selected-skill routing note
+- Integrated diagnosis
+- Recommended response path
+- Next-step menu with specialist skills
+
+## Avoid / Do Not
+
+- Do not answer as a generic PM assistant without routing.
+- Do not call every plausible skill; select only the few that materially affect the answer.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,17 +58,7 @@ Main skill for any project or account case, real situation, or problem. It diagn
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-- Always show the selected specialist skills and a short reason before giving the integrated answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -45,7 +67,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `project-situation-advisor` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Specialist skills called
 - Integrated cross-domain response
@@ -55,6 +77,14 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
+- Always show the selected specialist skills and a short reason before giving the integrated answer.
 
 ## Coordination With Other Skills
 

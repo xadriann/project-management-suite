@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Prioritization"
+  short_description: "Prioritization matrix and PM guidance"
+  default_prompt: "Use $portfolio-prioritization to create a prioritization matrix for this situation."

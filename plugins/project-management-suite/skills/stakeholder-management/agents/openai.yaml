@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Management"
+  short_description: "Stakeholder register and PM guidance"
+  default_prompt: "Use $stakeholder-management to create a stakeholder register for this situation."

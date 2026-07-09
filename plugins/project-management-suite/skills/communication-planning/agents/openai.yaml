@@ -1,0 +1,4 @@
+interface:
+  display_name: "Communication Planning"
+  short_description: "Communication plan and PM guidance"
+  default_prompt: "Use $communication-planning to create a communication plan for this situation."

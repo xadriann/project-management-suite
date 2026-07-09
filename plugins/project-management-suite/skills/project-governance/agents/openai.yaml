@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Governance"
+  short_description: "Governance model and PM guidance"
+  default_prompt: "Use $project-governance to create a governance model for this situation."

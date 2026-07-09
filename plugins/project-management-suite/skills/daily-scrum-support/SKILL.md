@@ -17,7 +17,36 @@ description: "Detect blockers, dependencies, deviations, and actions during dail
 
 Detect blockers, dependencies, deviations, and actions during daily execution.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Focus on progress toward the sprint goal rather than status theater.
+- Identify blockers, dependencies, aging work, overloaded people, and decisions needed.
+- Turn issues into same-day follow-up actions with owners.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What work is blocked or aging?
+- What threatens the sprint goal today?
+- Who must talk after the daily to unblock progress?
+
+## Concrete Outputs
+
+- Daily blockers
+- Same-day action list
+- Escalation needs
+- Sprint goal risk
+
+## Avoid / Do Not
+
+- Do not produce a transcript of updates; produce actionable coordination.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Detect blockers, dependencies, deviations, and actions during daily execution.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Detect blockers, dependencies, deviations, and actions during daily execution.
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Detect blockers, dependencies, deviations, and actions during daily execution.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `daily-scrum-support` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Agile artifact
 - Inspect-and-adapt actions
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Detect blockers, dependencies, deviations, and actions during daily execution.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

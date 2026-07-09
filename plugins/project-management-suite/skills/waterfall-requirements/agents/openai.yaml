@@ -1,0 +1,4 @@
+interface:
+  display_name: "Waterfall Requirements"
+  short_description: "Requirements register and PM guidance"
+  default_prompt: "Use $waterfall-requirements to create a requirements register for this situation."

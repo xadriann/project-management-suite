@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope Pressure Management"
+  short_description: "Scope pressure diagnosis and PM guidance"
+  default_prompt: "Use $scope-pressure-management to create a scope pressure diagnosis for this situation."

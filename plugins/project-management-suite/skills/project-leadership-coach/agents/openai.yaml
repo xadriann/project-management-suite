@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Leadership Coach"
+  short_description: "Leadership diagnosis and PM guidance"
+  default_prompt: "Use $project-leadership-coach to create a leadership diagnosis for this situation."

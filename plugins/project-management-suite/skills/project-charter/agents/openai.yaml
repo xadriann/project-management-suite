@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Charter"
+  short_description: "Project charter and PM guidance"
+  default_prompt: "Use $project-charter to create a project charter for this situation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Case Solver"
+  short_description: "Case evidence map and PM guidance"
+  default_prompt: "Use $pm-case-solver to create a case evidence map for this situation."

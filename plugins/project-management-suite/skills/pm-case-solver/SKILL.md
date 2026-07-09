@@ -17,7 +17,39 @@ description: "Solve practical master's-level cases, exams, and assignments about
 
 Solve practical master's-level cases, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, accounts, governance, or leadership with an academic structure and case-based justification.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Extract the case facts, numerical data, actors, tensions, and the exact question verb.
+- Identify the academic concepts that fit the case and reject concepts that are only loosely related.
+- Build the answer in prose: thesis, case evidence, concept application, justification, and conclusion.
+- When several activities are listed, explain how each contributes to the requested criterion.
+- If the user provided a draft, critique it before rewriting.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Do you want a guided explanation or a final answer ready to submit?
+- Is there a required framework, rubric, word count, or course topic?
+- Should the tone be academic, concise exam-style, or more professional?
+
+## Concrete Outputs
+
+- Case evidence map
+- Applicable concepts
+- Final academic answer
+- Improvement notes for the user's draft
+
+## Avoid / Do Not
+
+- Do not produce bullet-heavy operational checklists unless requested.
+- Do not invent company names, acceptance facts, or missing outcomes.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Solve practical master's-level cases, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, accounts, governance, or leadership with an academic structure and case-based justification.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,18 +58,7 @@ Solve practical master's-level cases, exams, and assignments about project manag
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Solve practical master's-level cases, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, accounts, governance, or leadership with an academic structure and case-based justification.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-- For case-study prompts, identify the exact verb in the question: analyze, justify, compare, propose, evaluate, or decide.
-- Build the answer from case evidence plus project-management concepts; avoid generic textbook lists disconnected from the scenario.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -46,7 +67,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `pm-case-solver` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Academically written answer
 - Theoretical justification
@@ -56,6 +77,15 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Solve practical master's-level cases, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, accounts, governance, or leadership with an academic structure and case-based justification.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
+- For case-study prompts, identify the exact verb in the question: analyze, justify, compare, propose, evaluate, or decide.
+- Build the answer from case evidence plus project-management concepts; avoid generic textbook lists disconnected from the scenario.
 
 ## Coordination With Other Skills
 

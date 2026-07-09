@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vendor Partner Management"
+  short_description: "Vendor issue diagnosis and PM guidance"
+  default_prompt: "Use $vendor-partner-management to create a vendor issue diagnosis for this situation."

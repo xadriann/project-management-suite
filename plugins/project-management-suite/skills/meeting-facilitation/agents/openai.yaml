@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Facilitation"
+  short_description: "Meeting agenda and PM guidance"
+  default_prompt: "Use $meeting-facilitation to create a meeting agenda for this situation."

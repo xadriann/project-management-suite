@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hybrid Project Management"
+  short_description: "Hybrid operating model and PM guidance"
+  default_prompt: "Use $hybrid-project-management to create a hybrid operating model for this situation."

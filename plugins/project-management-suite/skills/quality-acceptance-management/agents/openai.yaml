@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Acceptance Management"
+  short_description: "Acceptance plan and PM guidance"
+  default_prompt: "Use $quality-acceptance-management to create a acceptance plan for this situation."

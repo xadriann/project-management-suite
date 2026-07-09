@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Management"
+  short_description: "Team diagnosis and PM guidance"
+  default_prompt: "Use $team-management to create a team diagnosis for this situation."

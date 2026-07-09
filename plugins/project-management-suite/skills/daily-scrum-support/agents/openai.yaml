@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Scrum Support"
+  short_description: "Daily blockers and PM guidance"
+  default_prompt: "Use $daily-scrum-support to create a daily blockers for this situation."

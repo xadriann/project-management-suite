@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize Writing"
+  short_description: "Final polished text and PM guidance"
+  default_prompt: "Use $humanize-writing to create a final polished text for this situation."

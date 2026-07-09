@@ -17,7 +17,37 @@ description: "For red projects: diagnose deviations and create recovery plan, re
 
 For red projects: diagnose deviations and create recovery plan, replanning, communication, quick wins, and weekly control.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Stabilize first: identify red conditions, immediate containment, and decision authority.
+- Replan scope, schedule, resources, quality, risks, and governance cadence.
+- Create weekly recovery control with visible owners and metrics.
+- Communicate honestly with client/sponsor/team.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What commitments are already missed or at risk?
+- What can be de-scoped, delayed, reinforced, or escalated?
+- What must happen in the next 48 hours?
+
+## Concrete Outputs
+
+- Recovery diagnosis
+- 48-hour stabilization plan
+- Recovery roadmap
+- Weekly control model
+
+## Avoid / Do Not
+
+- Do not create a recovery plan without changing control cadence or decision rights.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: For red projects: diagnose deviations and create recovery plan, replanning, communication, quick wins, and weekly control.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +56,7 @@ For red projects: diagnose deviations and create recovery plan, replanning, comm
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: For red projects: diagnose deviations and create recovery plan, replanning, communication, quick wins, and weekly control.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +65,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `delivery-recovery-plan` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +75,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: For red projects: diagnose deviations and create recovery plan, replanning, communication, quick wins, and weekly control.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

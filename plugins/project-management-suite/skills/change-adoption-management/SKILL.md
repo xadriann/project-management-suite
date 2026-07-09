@@ -17,7 +17,36 @@ description: "Manage change adoption: resistance, training, communication, champ
 
 Manage change adoption: resistance, training, communication, champions, user impact, and transition plan.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Assess who is affected, how work changes, and where resistance will appear.
+- Design communication, training, support, champions, and transition activities.
+- Define adoption metrics and post-go-live reinforcement.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- Whose daily work changes and how?
+- What resistance is rational from the user's perspective?
+- What support is needed after go-live?
+
+## Concrete Outputs
+
+- Change impact assessment
+- Adoption plan
+- Training/communication plan
+- Adoption metrics
+
+## Avoid / Do Not
+
+- Do not assume deployment equals adoption.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Manage change adoption: resistance, training, communication, champions, user impact, and transition plan.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Manage change adoption: resistance, training, communication, champions, user imp
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Manage change adoption: resistance, training, communication, champions, user impact, and transition plan.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `change-adoption-management` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Manage change adoption: resistance, training, communication, champions, user impact, and transition plan.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Situation Diagnosis"
+  short_description: "Symptom/cause map and PM guidance"
+  default_prompt: "Use $project-situation-diagnosis to create a symptom/cause map for this situation."

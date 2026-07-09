@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expectation Management"
+  short_description: "Expectation gap analysis and PM guidance"
+  default_prompt: "Use $expectation-management to create a expectation gap analysis for this situation."

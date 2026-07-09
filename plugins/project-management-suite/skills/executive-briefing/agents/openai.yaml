@@ -1,0 +1,4 @@
+interface:
+  display_name: "Executive Briefing"
+  short_description: "Executive summary and PM guidance"
+  default_prompt: "Use $executive-briefing to create a executive summary for this situation."

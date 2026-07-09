@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Status Reporting"
+  short_description: "Executive status report and PM guidance"
+  default_prompt: "Use $project-status-reporting to create a executive status report for this situation."

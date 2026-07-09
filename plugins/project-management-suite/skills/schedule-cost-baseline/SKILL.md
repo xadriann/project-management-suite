@@ -17,7 +17,36 @@ description: "Build the schedule and cost baseline, critical path, buffers, and 
 
 Build the schedule and cost baseline, critical path, buffers, and deviation tracking.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Build a schedule from dependencies, effort, resource constraints, milestones, and critical path.
+- Build the cost baseline from work packages, rates, procurement, contingency, and reserves.
+- Compare actuals to baseline and explain variances with corrective options.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What is the approved schedule and cost baseline?
+- Which activities are on or near the critical path?
+- What variance thresholds trigger action?
+
+## Concrete Outputs
+
+- Schedule baseline
+- Cost baseline
+- Critical path view
+- Variance analysis
+
+## Avoid / Do Not
+
+- Do not report delays without linking them to baseline impact.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Build the schedule and cost baseline, critical path, buffers, and deviation tracking.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Build the schedule and cost baseline, critical path, buffers, and deviation trac
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Build the schedule and cost baseline, critical path, buffers, and deviation tracking.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `schedule-cost-baseline` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Waterfall deliverable
 - Required gate or approval
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Build the schedule and cost baseline, critical path, buffers, and deviation tracking.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

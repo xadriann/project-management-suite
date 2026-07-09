@@ -17,7 +17,36 @@ description: "Create the WBS/EDT, work package dictionary, deliverables, and sco
 
 Create the WBS/EDT, work package dictionary, deliverables, and scope control.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Break approved scope into deliverables, work packages, and control accounts.
+- Create a work package dictionary with owner, description, acceptance, assumptions, and exclusions.
+- Use WBS boundaries to detect missing work and scope creep.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What deliverable does this work package produce?
+- What is excluded from this work package?
+- Who owns acceptance for each package?
+
+## Concrete Outputs
+
+- WBS/EDT
+- Work package dictionary
+- Scope boundary list
+- Acceptance mapping
+
+## Avoid / Do Not
+
+- Do not create task lists that cannot be traced to deliverables.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Create the WBS/EDT, work package dictionary, deliverables, and scope control.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Create the WBS/EDT, work package dictionary, deliverables, and scope control.
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Create the WBS/EDT, work package dictionary, deliverables, and scope control.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `wbs-scope-management` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Waterfall deliverable
 - Required gate or approval
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Create the WBS/EDT, work package dictionary, deliverables, and scope control.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

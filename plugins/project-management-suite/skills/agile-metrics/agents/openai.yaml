@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agile Metrics"
+  short_description: "Metric interpretation and PM guidance"
+  default_prompt: "Use $agile-metrics to create a metric interpretation for this situation."

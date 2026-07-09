@@ -17,7 +17,36 @@ description: "Define and manage project quality: acceptance criteria, Definition
 
 Define and manage project quality: acceptance criteria, Definition of Done, reviews, defects, improvement plans, quality metrics, and preventive actions.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Define quality in verifiable terms for requirements, deliverables, tests, defects, and acceptance.
+- Identify where quality is failing: ambiguity, review, build, test, handover, or usage.
+- Create preventive and corrective actions with owners and metrics.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What does 'good enough' mean and who decides?
+- Where are defects or rework originating?
+- What review or test gate is missing?
+
+## Concrete Outputs
+
+- Quality plan
+- DoD/acceptance criteria
+- Defect cause analysis
+- Improvement actions
+
+## Avoid / Do Not
+
+- Do not treat quality as testing only.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Define and manage project quality: acceptance criteria, Definition of Done, reviews, defects, improvement plans, quality metrics, and preventive actions.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Define and manage project quality: acceptance criteria, Definition of Done, revi
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Define and manage project quality: acceptance criteria, Definition of Done, reviews, defects, improvement plans, quality metrics, and preventive actions.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `quality-management` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Define and manage project quality: acceptance criteria, Definition of Done, reviews, defects, improvement plans, quality metrics, and preventive actions.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

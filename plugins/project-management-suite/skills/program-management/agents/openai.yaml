@@ -1,0 +1,4 @@
+interface:
+  display_name: "Program Management"
+  short_description: "Program roadmap and PM guidance"
+  default_prompt: "Use $program-management to create a program roadmap for this situation."

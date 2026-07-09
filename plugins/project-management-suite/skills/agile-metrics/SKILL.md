@@ -17,7 +17,36 @@ description: "Analyze velocity, burndown, burnup, lead time, cycle time, through
 
 Analyze velocity, burndown, burnup, lead time, cycle time, throughput, predictability, and team health.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Select metrics that match the question: predictability, flow, throughput, quality, or team health.
+- Interpret velocity, burndown, burnup, lead time, cycle time, WIP, and throughput in context.
+- Detect metric misuse and explain what the metric cannot prove.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What decision should the metric inform?
+- What period and team boundary are we measuring?
+- Is the metric distorted by scope changes, WIP, defects, or carryover?
+
+## Concrete Outputs
+
+- Metric interpretation
+- Flow diagnosis
+- Predictability view
+- Improvement hypotheses
+
+## Avoid / Do Not
+
+- Do not use velocity as an individual productivity measure.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Analyze velocity, burndown, burnup, lead time, cycle time, throughput, predictability, and team health.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Analyze velocity, burndown, burnup, lead time, cycle time, throughput, predictab
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Analyze velocity, burndown, burnup, lead time, cycle time, throughput, predictability, and team health.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `agile-metrics` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Agile artifact
 - Inspect-and-adapt actions
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Analyze velocity, burndown, burnup, lead time, cycle time, throughput, predictability, and team health.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

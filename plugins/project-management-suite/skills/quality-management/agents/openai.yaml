@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Management"
+  short_description: "Quality plan and PM guidance"
+  default_prompt: "Use $quality-management to create a quality plan for this situation."

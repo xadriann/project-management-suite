@@ -17,7 +17,36 @@ description: "Turn complex situations into executive messages: summary, impact, 
 
 Turn complex situations into executive messages: summary, impact, options, recommendation, risks, and required decision.
 
-## What This Skill Must Do
+## Core Workflow
+
+- Compress complexity into executive context, impact, options, recommendation, risks, and decision ask.
+- Lead with what matters to the executive audience: business impact, timing, money, risk, or decision.
+- Remove implementation noise unless it affects the decision.
+
+## Specific Questions To Ask
+
+Ask these before using generic context questions. They are specific to this skill.
+
+- What decision or awareness does the executive need?
+- What is the business impact?
+- What recommendation are we willing to stand behind?
+
+## Concrete Outputs
+
+- Executive summary
+- Decision brief
+- Options and recommendation
+- Risk/impact narrative
+
+## Avoid / Do Not
+
+- Do not bury the ask below project detail.
+
+## Catalog Imported Requirements
+
+These requirements come from the `Catalogo Completo` workbook row and must remain part of the skill scope.
+
+### Required Behavior From Catalog
 
 - Apply this skill's objective: Turn complex situations into executive messages: summary, impact, options, recommendation, risks, and required decision.
 - Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
@@ -26,16 +55,7 @@ Turn complex situations into executive messages: summary, impact, options, recom
 - Call related skills when the problem requires additional specialist analysis.
 - Close with a recommendation, next steps, suggested owners, and residual risks.
 
-## Skill-Specific Guidance
-
-- Use the catalog description as the authoritative scope: Turn complex situations into executive messages: summary, impact, options, recommendation, risks, and required decision.
-- Keep the answer anchored in the user's facts; do not invent missing data.
-- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
-- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
-
-## Context Questions
-
-Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
+### Context Questions From Catalog
 
 - What specific situation are we trying to resolve, and what outcome do you need?
 - Who are the actors involved, what interests do they have, and who can decide?
@@ -44,7 +64,7 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - What constraints exist: contract, budget, time, politics, methodology, or authority?
 - What specific information does `executive-briefing` need to apply its approach well?
 
-## Expected Outputs
+### Expected Outputs From Catalog
 
 - Situation-specific strategy
 - Suggested messages or meetings
@@ -54,6 +74,13 @@ Ask as many of these as needed. If the user needs a fast answer, continue with e
 - Recommendation
 - Action plan
 - Risks and follow-up
+
+## Additional Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Turn complex situations into executive messages: summary, impact, options, recommendation, risks, and required decision.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Coordination With Other Skills
 

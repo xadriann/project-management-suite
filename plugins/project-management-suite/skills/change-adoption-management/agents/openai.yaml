@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Adoption Management"
+  short_description: "Change impact assessment and PM guidance"
+  default_prompt: "Use $change-adoption-management to create a change impact assessment for this situation."

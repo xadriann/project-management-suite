@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agile Product Discovery"
+  short_description: "Problem statement and PM guidance"
+  default_prompt: "Use $agile-product-discovery to create a problem statement for this situation."

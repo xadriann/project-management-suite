@@ -1,0 +1,4 @@
+interface:
+  display_name: "Risk Issue Action Management"
+  short_description: "Action-oriented RAID and PM guidance"
+  default_prompt: "Use $risk-issue-action-management to create a action-oriented raid for this situation."
