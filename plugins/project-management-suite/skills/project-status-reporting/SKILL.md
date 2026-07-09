@@ -1,57 +1,72 @@
 ---
 name: project-status-reporting
-description: "Create executive status reporting with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions. Use when the user asks for base support, project/account advice, an academic case answer, an operational plan, a meeting/email/report, or a decision-ready recommendation."
+description: "Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions. Use when the user needs base support, project/account advice, an academic case answer, an operational plan, a meeting/email/report, or a decision-ready recommendation."
 ---
 
 # project-status-reporting
 
+## Catalog Metadata
+
+- Catalog ID: 8
+- Category: Base
+- Priority: P0
+- Source sheet: `Catalogo Completo`
+- Imported fields: skill name, category, priority, full description, required behavior, context questions, expected outputs, outbound skill calls, inbound skill calls, frontmatter intent, and base SKILL.md intent.
+
 ## Purpose
 
-Create executive status reporting with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
+Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
 
-## Workflow
+## What This Skill Must Do
 
-- Clarify the user's desired output: diagnosis, strategy, plan, matrix, meeting agenda, email, report, executive brief, academic answer, or coaching.
-- Gather enough context before recommending. Ask focused questions when missing information could change the answer.
-- Separate confirmed facts, interpretations, assumptions, symptoms, root causes, impacts, risks, and decisions needed.
-- Apply the relevant project-management, agile, waterfall, account-management, leadership, or communication concepts.
-- Produce a practical answer with clear next steps, owners or responsible roles, timing, and follow-up.
-- State assumptions explicitly and avoid inventing facts.
+- Apply this skill's objective: Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
+- Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
+- Separate facts, symptoms, likely causes, impacts, risks, pending decisions, and options.
+- Build a practical and actionable output: plan, matrix, report, script, email, decision brief, academic answer, or checklist depending on the case.
+- Call related skills when the problem requires additional specialist analysis.
+- Close with a recommendation, next steps, suggested owners, and residual risks.
+
+## Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
 
 ## Context Questions
 
-Ask as many of these as needed:
+Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
 
-- What situation are we trying to resolve, and what output do you need?
-- Who are the actors involved, what do they want, and who can decide?
-- Which facts are confirmed, and which points are assumptions or perceptions?
-- What is the impact on scope, schedule, cost, quality, team, client, account health, or reputation?
-- What constraints apply: contract, budget, timing, politics, methodology, authority, or available resources?
-- What extra context would materially change the recommendation for project-status-reporting?
+- What specific situation are we trying to resolve, and what outcome do you need?
+- Who are the actors involved, what interests do they have, and who can decide?
+- Which facts are confirmed, and which points are perceptions or assumptions?
+- What is the impact on scope, schedule, cost, quality, team, client, or account?
+- What constraints exist: contract, budget, time, politics, methodology, or authority?
+- What specific information does `project-status-reporting` need to apply its approach well?
 
 ## Expected Outputs
 
-- Project management artifact
+- Relevant project-management artifact
 - Control criteria
-- Structured diagnosis
-- Open questions and explicit assumptions
-- Options and trade-offs
-- Recommended approach
-- Concrete action plan
-- Risks, owners, and follow-up
+- Diagnosis
+- Open questions
+- Options
+- Recommendation
+- Action plan
+- Risks and follow-up
 
 ## Coordination With Other Skills
 
-Call these skills when their domain is needed: executive-briefing, risk-issue-management, communication-planning, humanize-writing.
-This skill may be called by: project-situation-advisor, risk-issue-management, project-governance, project-closure, schedule-cost-baseline, agile-metrics, release-planning, program-management, pm-audit, communication-planning, risk-issue-action-management, executive-briefing.
-
-
+Call these skills when their domain is needed: executive-briefing, risk-issue-management, communication-planning.
+This skill may be called by: risk-issue-management, project-governance, project-closure, schedule-cost-baseline, agile-metrics, release-planning, program-management, pm-audit, communication-planning, risk-issue-action-management, executive-briefing.
 
 ## Final-Output Rule
+
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.
 
 ## Quality Bar
 
+- Use the catalog fields above as the skill's scope, not a generic project-management template.
 - Be concrete and situation-specific.
 - Explain why the recommendation fits this case.
 - Prefer useful action over generic theory.

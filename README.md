@@ -34,3 +34,15 @@ codex plugin marketplace upgrade
 ```
 
 Start a new Codex thread after updating so the refreshed skills are loaded.
+
+## Regenerating Skills From The Catalog
+
+The workbook catalog is the source of truth for the skill definitions. To rebuild
+the plugin skills from the `Catalogo Completo` sheet:
+
+```bash
+python3 plugins/project-management-suite/scripts/build_skills_from_catalog.py /path/to/especificacion_completa_skills_gestion_proyectos_cuentas.xlsx
+```
+
+The legacy `generate_plugin_files.mjs` command now delegates to the catalog
+builder so the plugin is not regenerated from a hardcoded generic template.

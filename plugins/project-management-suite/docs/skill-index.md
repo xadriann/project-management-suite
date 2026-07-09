@@ -4,15 +4,15 @@
 
 - Category: Orchestration
 - Priority: P0
-- Purpose: Main entry point for any real project, account, team, stakeholder, delivery, conflict, or academic case situation. It diagnoses the domains involved, asks for missing context, calls the relevant specialist skills, and returns an integrated answer.
-- Calls: pm-case-solver, project-situation-diagnosis, project-charter, stakeholder-management, project-planning, risk-issue-management, project-governance, project-status-reporting, change-control, project-closure, waterfall-initiation, waterfall-requirements, wbs-scope-management, schedule-cost-baseline, quality-acceptance-management, procurement-vendor-management, agile-product-discovery, product-backlog-management, sprint-planning, daily-scrum-support, sprint-review-demo, retrospective-facilitator, agile-metrics, release-planning, hybrid-project-management, program-management, portfolio-prioritization, pm-audit, pm-coach, quality-management, stakeholder-strategy, team-management, conflict-management, client-account-management, expectation-management, escalation-management, communication-planning, decision-management, meeting-facilitation, risk-issue-action-management, scope-pressure-management, delivery-recovery-plan, vendor-partner-management, business-it-alignment, change-adoption-management, project-leadership-coach, account-growth-opportunities, executive-briefing, humanize-writing
+- Purpose: Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
+- Calls: project-situation-diagnosis, pm-case-solver, conflict-management, stakeholder-strategy, team-management, quality-management, communication-planning, client-account-management, delivery-recovery-plan, executive-briefing
 
 ## pm-case-solver
 
 - Category: Academic
 - Priority: P0
-- Purpose: Solve master's-level case studies, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, governance, account management, and leadership with an academically defensible structure.
-- Calls: project-situation-diagnosis, conflict-management, stakeholder-strategy, team-management, quality-management, project-governance, executive-briefing, humanize-writing
+- Purpose: Solve practical master's-level cases, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, accounts, governance, or leadership with an academic structure and case-based justification.
+- Calls: project-situation-diagnosis, conflict-management, stakeholder-strategy, team-management, quality-management, project-governance, executive-briefing
 
 ## project-charter
 
@@ -32,42 +32,42 @@
 
 - Category: Base
 - Priority: P0
-- Purpose: Turn objectives into deliverables, milestones, dependencies, a macro schedule, and an execution plan.
+- Purpose: Turn objectives into deliverables, milestones, dependencies, a high-level schedule, and an execution plan.
 - Calls: wbs-scope-management, schedule-cost-baseline, risk-issue-management, project-governance
 
 ## risk-issue-management
 
 - Category: Base
 - Priority: P0
-- Purpose: Manage risks, issues, assumptions, and dependencies using a RAID log with probability, impact, owners, and mitigations.
+- Purpose: Manage risks, issues, assumptions, and dependencies with a RAID log, probability, impact, owners, and mitigations.
 - Calls: risk-issue-action-management, escalation-management, project-status-reporting
 
 ## project-governance
 
 - Category: Base
 - Priority: P0
-- Purpose: Design project governance: tracking cadence, committees, roles, RACI, reporting, decision criteria, and escalation paths.
+- Purpose: Design the project governance cadence: committees, roles, RACI, reporting, decision criteria, and escalation paths.
 - Calls: meeting-facilitation, project-status-reporting, decision-management, escalation-management
 
 ## project-status-reporting
 
 - Category: Base
 - Priority: P0
-- Purpose: Create executive status reporting with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
-- Calls: executive-briefing, risk-issue-management, communication-planning, humanize-writing
+- Purpose: Create executive reports with RAG status, progress, blockers, upcoming milestones, critical risks, and required decisions.
+- Calls: executive-briefing, risk-issue-management, communication-planning
 
 ## change-control
 
 - Category: Base
 - Priority: P0
-- Purpose: Evaluate scope changes, impact on cost, time, quality, approval, traceability, and stakeholder communication.
+- Purpose: Evaluate scope changes, their impact on cost, time, and quality, approval needs, traceability, and stakeholder communication.
 - Calls: scope-pressure-management, decision-management, quality-management, communication-planning
 
 ## project-closure
 
 - Category: Base
 - Priority: P1
-- Purpose: Close the project with formal acceptance, lessons learned, operational handover, and measurement against objectives.
+- Purpose: Close the project through formal acceptance, lessons learned, operational handover, and measurement against objectives.
 - Calls: quality-acceptance-management, project-status-reporting, client-account-management, change-adoption-management
 
 ## waterfall-initiation
@@ -88,28 +88,28 @@
 
 - Category: Waterfall
 - Priority: P0
-- Purpose: Create WBS/EDT, work package dictionary, deliverables, and scope control.
+- Purpose: Create the WBS/EDT, work package dictionary, deliverables, and scope control.
 - Calls: project-planning, change-control, schedule-cost-baseline
 
 ## schedule-cost-baseline
 
 - Category: Waterfall
 - Priority: P0
-- Purpose: Build schedule and cost baselines, critical path, buffers, and deviation tracking.
+- Purpose: Build the schedule and cost baseline, critical path, buffers, and deviation tracking.
 - Calls: project-planning, risk-issue-management, project-status-reporting, delivery-recovery-plan
 
 ## quality-acceptance-management
 
 - Category: Waterfall
 - Priority: P0
-- Purpose: Define quality plan, reviews, acceptance criteria, gates, and formal deliverable validation.
+- Purpose: Define the quality plan, reviews, acceptance criteria, gates, and formal deliverable validation.
 - Calls: quality-management, waterfall-requirements, project-closure
 
 ## procurement-vendor-management
 
 - Category: Waterfall
 - Priority: P1
-- Purpose: Manage procurement and vendors: RFPs, evaluation, contracts, SLAs, deliverables, tracking, and acceptance.
+- Purpose: Manage vendors through RFPs, evaluation, contracts, SLAs, deliverables, tracking, and acceptance.
 - Calls: vendor-partner-management, risk-issue-management, quality-acceptance-management, escalation-management
 
 ## agile-product-discovery
@@ -123,21 +123,21 @@
 
 - Category: Agile
 - Priority: P0
-- Purpose: Create, refine, clean, and prioritize backlogs with epics, features, user stories, acceptance criteria, and dependencies.
+- Purpose: Create, refine, clean, and prioritize the backlog with epics, features, user stories, acceptance criteria, and dependencies.
 - Calls: agile-product-discovery, quality-management, release-planning, stakeholder-strategy
 
 ## sprint-planning
 
 - Category: Agile
 - Priority: P0
-- Purpose: Prepare sprint planning: sprint goal, capacity, story selection, task breakdown, dependencies, and risks.
+- Purpose: Prepare sprint planning: sprint goal, capacity, story selection, task breakdown, and risks.
 - Calls: product-backlog-management, team-management, risk-issue-management, agile-metrics
 
 ## daily-scrum-support
 
 - Category: Agile
 - Priority: P1
-- Purpose: Support daily execution by detecting blockers, dependencies, deviations, and concrete follow-up actions.
+- Purpose: Detect blockers, dependencies, deviations, and actions during daily execution.
 - Calls: team-management, risk-issue-action-management, escalation-management
 
 ## sprint-review-demo
@@ -145,7 +145,7 @@
 - Category: Agile
 - Priority: P1
 - Purpose: Prepare sprint reviews with demo narrative, delivered increment, feedback, metrics, and product decisions.
-- Calls: communication-planning, stakeholder-strategy, decision-management, release-planning, humanize-writing
+- Calls: communication-planning, stakeholder-strategy, decision-management, release-planning
 
 ## retrospective-facilitator
 
@@ -193,14 +193,14 @@
 
 - Category: Hybrid / Escalation
 - Priority: P1
-- Purpose: Review a project and detect issues in planning, governance, scope, risks, reporting, or delivery.
+- Purpose: Review a project and detect problems in planning, governance, scope, risks, reporting, or delivery.
 - Calls: project-situation-diagnosis, project-governance, risk-issue-management, quality-management, project-status-reporting
 
 ## pm-coach
 
 - Category: Hybrid / Escalation
 - Priority: P1
-- Purpose: Coach the project manager or account manager on difficult conversations, committees, escalations, decisions, posture, and pressure management.
+- Purpose: Act as a project-manager mentor for difficult conversations, committees, escalations, and decisions.
 - Calls: project-leadership-coach, communication-planning, meeting-facilitation, escalation-management
 
 ## project-situation-diagnosis
@@ -221,14 +221,14 @@
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Go beyond stakeholder identification by defining power and interest, resistance, key messages, alliances, political risks, and influence plans.
+- Purpose: Manage stakeholders strategically: power and interest, resistance, key messages, alliances, political risks, and influence plan.
 - Calls: stakeholder-management, communication-planning, expectation-management, client-account-management
 
 ## team-management
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Manage the team: roles, responsibilities, workload, motivation, performance, autonomy, internal dependencies, and collaboration dynamics.
+- Purpose: Manage the project team: roles, responsibilities, workload, motivation, performance, autonomy, internal dependencies, and collaboration dynamics.
 - Calls: conflict-management, meeting-facilitation, project-governance, retrospective-facilitator
 
 ## conflict-management
@@ -242,14 +242,14 @@
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Manage accounts: client relationship, satisfaction, expectations, renewal, opportunities, churn risk, QBRs, and account plans.
+- Purpose: Manage account health: client relationship, satisfaction, expectations, renewal, opportunities, churn risk, QBRs, and account plans.
 - Calls: stakeholder-strategy, expectation-management, account-growth-opportunities, executive-briefing
 
 ## expectation-management
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Handle misalignment between what was promised, understood, contracted, and possible. Create realignment plans and difficult conversations.
+- Purpose: Handle misalignment between what was promised, understood, and possible. Create realignment messages, plans, and difficult conversations.
 - Calls: change-control, communication-planning, client-account-management, scope-pressure-management
 
 ## escalation-management
@@ -263,8 +263,8 @@
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Design communications for project and account work: committees, status reports, stakeholder messages, delicate emails, executive narratives, and bad-news management.
-- Calls: stakeholder-strategy, project-status-reporting, executive-briefing, meeting-facilitation, humanize-writing
+- Purpose: Design project and account communications: committees, status reports, stakeholder messages, delicate emails, executive narratives, and bad-news management.
+- Calls: stakeholder-strategy, project-status-reporting, executive-briefing, meeting-facilitation
 
 ## decision-management
 
@@ -284,7 +284,7 @@
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Extend RAID beyond logging by proposing actions, owners, deadlines, mitigation strategy, escalation, and follow-up.
+- Purpose: Extend RAID beyond logging by proposing actions, owners, deadlines, mitigation strategy, and follow-up.
 - Calls: risk-issue-management, escalation-management, project-status-reporting
 
 ## scope-pressure-management
@@ -298,50 +298,50 @@
 
 - Category: Daily management
 - Priority: P0
-- Purpose: For red or troubled projects. Diagnose deviations and create a recovery plan, replanning, communication, quick wins, and weekly control.
+- Purpose: For red projects: diagnose deviations and create recovery plan, replanning, communication, quick wins, and weekly control.
 - Calls: project-situation-diagnosis, schedule-cost-baseline, risk-issue-action-management, communication-planning, executive-briefing
 
 ## vendor-partner-management
 
 - Category: Daily management
 - Priority: P1
-- Purpose: Manage vendors, partners, and third parties: SLAs, deliverables, delays, quality, responsibilities, penalties, and collaboration.
+- Purpose: Manage vendors, partners, or third parties: SLAs, deliverables, delays, quality, responsibilities, penalties, and collaboration.
 - Calls: procurement-vendor-management, risk-issue-action-management, quality-management, escalation-management
 
 ## business-it-alignment
 
 - Category: Daily management
 - Priority: P1
-- Purpose: Help when business and IT are not aligned. Translate needs, detect misunderstandings, structure agreements, and connect technical goals to business value.
+- Purpose: Align business and IT: translate needs, detect misunderstandings, structure agreements, and connect technical goals to business value.
 - Calls: stakeholder-strategy, waterfall-requirements, agile-product-discovery, communication-planning
 
 ## change-adoption-management
 
 - Category: Daily management
 - Priority: P1
-- Purpose: Manage change adoption: resistance, training, communication, champions, user impact, transition planning, and adoption metrics.
+- Purpose: Manage change adoption: resistance, training, communication, champions, user impact, and transition plan.
 - Calls: stakeholder-strategy, communication-planning, client-account-management, release-planning
 
 ## project-leadership-coach
 
 - Category: Daily management
 - Priority: P1
-- Purpose: Help the PM or account manager prepare conversations, take a position, prioritize, manage pressure, and decide the next best move.
-- Calls: pm-coach, communication-planning, conflict-management, decision-management, humanize-writing
+- Purpose: Help a PM or account manager prepare conversations, take a position, prioritize, manage pressure, and decide the next best move.
+- Calls: pm-coach, communication-planning, conflict-management, decision-management
 
 ## account-growth-opportunities
 
 - Category: Daily management
 - Priority: P2
-- Purpose: Detect growth opportunities in existing accounts: expansions, improvements, new services, risks that can become opportunities, and commercial narratives.
+- Purpose: Detect opportunities in existing accounts: expansions, improvements, new services, risks that can become opportunities, and commercial narrative.
 - Calls: client-account-management, stakeholder-strategy, business-it-alignment, executive-briefing
 
 ## executive-briefing
 
 - Category: Daily management
 - Priority: P0
-- Purpose: Turn complex situations into executive messages: executive summary, impact, options, recommendation, risks, and required decision.
-- Calls: project-status-reporting, communication-planning, decision-management, escalation-management, humanize-writing
+- Purpose: Turn complex situations into executive messages: summary, impact, options, recommendation, risks, and required decision.
+- Calls: project-status-reporting, communication-planning, decision-management, escalation-management
 
 ## humanize-writing
 
@@ -349,4 +349,3 @@
 - Priority: P0
 - Purpose: Rewrite, edit, or audit text when something is ready to send, submit, deliver, publish, or show to people other than the skill user. Preserve meaning while making the output sound natural, specific, human, and audience-appropriate.
 - Calls: None by default
-

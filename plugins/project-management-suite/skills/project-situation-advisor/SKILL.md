@@ -1,50 +1,65 @@
 ---
 name: project-situation-advisor
-description: "Main entry point for any real project, account, team, stakeholder, delivery, conflict, or academic case situation. It diagnoses the domains involved, asks for missing context, calls the relevant specialist skills, and returns an integrated answer. Use when the user asks for orchestration support, project/account advice, an academic case answer, an operational plan, a meeting/email/report, or a decision-ready recommendation."
+description: "Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer. Use when the user needs orchestration support, project/account advice, an academic case answer, an operational plan, a meeting/email/report, or a decision-ready recommendation."
 ---
 
 # project-situation-advisor
 
+## Catalog Metadata
+
+- Catalog ID: 1
+- Category: Orchestration
+- Priority: P0
+- Source sheet: `Catalogo Completo`
+- Imported fields: skill name, category, priority, full description, required behavior, context questions, expected outputs, outbound skill calls, inbound skill calls, frontmatter intent, and base SKILL.md intent.
+
 ## Purpose
 
-Main entry point for any real project, account, team, stakeholder, delivery, conflict, or academic case situation. It diagnoses the domains involved, asks for missing context, calls the relevant specialist skills, and returns an integrated answer.
+Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
 
-## Workflow
+## What This Skill Must Do
 
-- Clarify the user's desired output: diagnosis, strategy, plan, matrix, meeting agenda, email, report, executive brief, academic answer, or coaching.
-- Gather enough context before recommending. Ask focused questions when missing information could change the answer.
-- Separate confirmed facts, interpretations, assumptions, symptoms, root causes, impacts, risks, and decisions needed.
-- Apply the relevant project-management, agile, waterfall, account-management, leadership, or communication concepts.
-- Produce a practical answer with clear next steps, owners or responsible roles, timing, and follow-up.
-- State assumptions explicitly and avoid inventing facts.
+- Apply this skill's objective: Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
+- Ask context questions until the relevant ambiguity is reduced; if the request is urgent, continue with explicit assumptions.
+- Separate facts, symptoms, likely causes, impacts, risks, pending decisions, and options.
+- Build a practical and actionable output: plan, matrix, report, script, email, decision brief, academic answer, or checklist depending on the case.
+- Call related skills when the problem requires additional specialist analysis.
+- Close with a recommendation, next steps, suggested owners, and residual risks.
+
+## Skill-Specific Guidance
+
+- Use the catalog description as the authoritative scope: Main skill for any project or account case, real situation, or problem. It diagnoses the domains involved, asks for the necessary context, and coordinates specialist skills to deliver the best possible answer.
+- Keep the answer anchored in the user's facts; do not invent missing data.
+- When the user is working on an academic case, favor a well-argued prose answer over operational tables unless asked otherwise.
+- Treat related skills as specialist lenses, not as a mandatory checklist; select only the ones that materially improve the answer.
+- Always show the selected specialist skills and a short reason before giving the integrated answer.
 
 ## Context Questions
 
-Ask as many of these as needed:
+Ask as many of these as needed. If the user needs a fast answer, continue with explicit assumptions.
 
-- What situation are we trying to resolve, and what output do you need?
-- Who are the actors involved, what do they want, and who can decide?
-- Which facts are confirmed, and which points are assumptions or perceptions?
-- What is the impact on scope, schedule, cost, quality, team, client, account health, or reputation?
-- What constraints apply: contract, budget, timing, politics, methodology, authority, or available resources?
-- What extra context would materially change the recommendation for project-situation-advisor?
+- What specific situation are we trying to resolve, and what outcome do you need?
+- Who are the actors involved, what interests do they have, and who can decide?
+- Which facts are confirmed, and which points are perceptions or assumptions?
+- What is the impact on scope, schedule, cost, quality, team, client, or account?
+- What constraints exist: contract, budget, time, politics, methodology, or authority?
+- What specific information does `project-situation-advisor` need to apply its approach well?
 
 ## Expected Outputs
 
-- Specialist skills selected
+- Specialist skills called
 - Integrated cross-domain response
-- Structured diagnosis
-- Open questions and explicit assumptions
-- Options and trade-offs
-- Recommended approach
-- Concrete action plan
-- Risks, owners, and follow-up
+- Diagnosis
+- Open questions
+- Options
+- Recommendation
+- Action plan
+- Risks and follow-up
 
 ## Coordination With Other Skills
 
-Call these skills when their domain is needed: pm-case-solver, project-situation-diagnosis, project-charter, stakeholder-management, project-planning, risk-issue-management, project-governance, project-status-reporting, change-control, project-closure, waterfall-initiation, waterfall-requirements, wbs-scope-management, schedule-cost-baseline, quality-acceptance-management, procurement-vendor-management, agile-product-discovery, product-backlog-management, sprint-planning, daily-scrum-support, sprint-review-demo, retrospective-facilitator, agile-metrics, release-planning, hybrid-project-management, program-management, portfolio-prioritization, pm-audit, pm-coach, quality-management, stakeholder-strategy, team-management, conflict-management, client-account-management, expectation-management, escalation-management, communication-planning, decision-management, meeting-facilitation, risk-issue-action-management, scope-pressure-management, delivery-recovery-plan, vendor-partner-management, business-it-alignment, change-adoption-management, project-leadership-coach, account-growth-opportunities, executive-briefing, humanize-writing.
+Call these skills when their domain is needed: project-situation-diagnosis, pm-case-solver, conflict-management, stakeholder-strategy, team-management, quality-management, communication-planning, client-account-management, delivery-recovery-plan, executive-briefing.
 This skill normally acts as an entry point or standalone capability.
-
 
 ## Routing Protocol
 
@@ -93,6 +108,7 @@ Before answering, classify the request and state the selected specialist skills 
 
 3. If several skills apply, do not dump every skill. Select the 2-6 skills that materially improve the answer and explain why.
 
+
 ## Next-Step Protocol
 
 After the first answer, continue by asking what the user wants next and offer concrete paths:
@@ -108,10 +124,12 @@ For academic cases, keep the answer in prose unless the user asks for tables or 
 
 
 ## Final-Output Rule
+
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.
 
 ## Quality Bar
 
+- Use the catalog fields above as the skill's scope, not a generic project-management template.
 - Be concrete and situation-specific.
 - Explain why the recommendation fits this case.
 - Prefer useful action over generic theory.
