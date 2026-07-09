@@ -1,0 +1,20 @@
+{
+  "name": "project-management-suite-local",
+  "interface": {
+    "displayName": "Project Management Suite Local"
+  },
+  "plugins": [
+    {
+      "name": "project-management-suite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/project-management-suite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

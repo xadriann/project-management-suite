@@ -1,0 +1,37 @@
+{
+  "name": "project-management-suite",
+  "version": "0.1.0",
+  "description": "A project, delivery, stakeholder, account, and leadership management suite for Codex.",
+  "author": {
+    "name": "Xabs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "project-management",
+    "agile",
+    "waterfall",
+    "stakeholders",
+    "account-management",
+    "leadership"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Management Suite",
+    "shortDescription": "Manage projects, accounts, stakeholders, teams, conflicts, quality, and delivery.",
+    "longDescription": "A reusable suite of Codex skills for project and account management across waterfall, agile, hybrid delivery, governance, stakeholder strategy, communication, conflict resolution, recovery plans, executive briefings, and final humanized writing.",
+    "developerName": "Xabs",
+    "category": "Productivity",
+    "capabilities": [
+      "Planning",
+      "Writing",
+      "Analysis",
+      "Coaching"
+    ],
+    "defaultPrompt": [
+      "Analyze this project situation and recommend next steps.",
+      "Solve this PM case study with a structured answer.",
+      "Prepare a client-ready executive project update."
+    ],
+    "brandColor": "#1F4E79"
+  }
+}
