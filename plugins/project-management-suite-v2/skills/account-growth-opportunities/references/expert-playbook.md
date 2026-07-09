@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `client-account-management`, `stakeholder-strategy`, `executive-briefing`.
 This skill may be called by: `client-account-management`.
 
+## Default Expert Response Pattern
+
+- Start with stakeholder/account diagnosis: power, interest, attitude, trust, value, or expectation gap.
+- Identify what each key actor is protecting, risking, or trying to achieve.
+- Translate project facts into the stakeholder's language: financial, operational, adoption, relationship, or strategic value.
+- End with engagement moves, message themes, owners, and timing.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

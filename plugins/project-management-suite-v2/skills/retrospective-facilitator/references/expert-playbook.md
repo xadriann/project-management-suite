@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `team-management`, `conflict-management`, `agile-metrics`.
 This skill may be called by: `agile-metrics`.
 
+## Default Expert Response Pattern
+
+- Start with the agile decision the answer should support: discovery, backlog, sprint, review, retro, metric, or release.
+- Tie recommendations to outcome, flow, readiness, feedback, or learning rather than ceremony compliance.
+- Name the concrete artifact: sprint goal, story, acceptance criteria, metric interpretation, release slice, or retro action.
+- Protect agility by exposing WIP, dependency, stakeholder, and quality trade-offs.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

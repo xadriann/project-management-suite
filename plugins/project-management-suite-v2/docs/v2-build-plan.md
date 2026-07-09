@@ -103,3 +103,9 @@ The V2 core is the canonical skill list requested by the user. The main orchestr
 - Added `## Expert Answer Rubric` to every skill playbook.
 - Hardened `scripts/validate_expert_skills.py` to require the global rubric, evaluation cases, and per-skill expert-answer rubrics.
 - Bumped plugin version to `0.4.2`.
+
+## Expert Response Pattern Pass
+
+- Added `## Default Expert Response Pattern` to every skill playbook.
+- Hardened `scripts/validate_expert_skills.py` to require at least four response-pattern steps per skill.
+- Bumped plugin version to `0.4.3`.

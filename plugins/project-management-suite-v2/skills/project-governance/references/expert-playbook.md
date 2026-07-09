@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `decision-management`, `meeting-facilitation`, `project-status-reporting`, `escalation-management`.
 This skill may be called by: `project-charter`, `project-planning`, `waterfall-initiation`, `procurement-vendor-management`, `hybrid-project-management`, `program-management`, `pm-audit`, `escalation-management`, `decision-management`.
 
+## Default Expert Response Pattern
+
+- Start with a fact-based diagnosis of the control problem.
+- Compare current state against baseline, acceptance criteria, tolerance, or agreed governance.
+- Separate immediate containment, corrective action, decision request, and follow-up cadence.
+- Make impacts on scope, schedule, cost, quality, risk, and trust explicit when relevant.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

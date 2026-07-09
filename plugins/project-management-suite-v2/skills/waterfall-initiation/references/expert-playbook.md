@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-charter`, `project-governance`, `stakeholder-management`, `risk-issue-management`.
 This skill normally acts as an entry point or standalone capability.
 
+## Default Expert Response Pattern
+
+- Start by naming the planning/authorization artifact being produced.
+- Separate objective, scope, assumptions, constraints, dependencies, and approvals.
+- Convert vague statements into measurable criteria or explicit assumptions.
+- End with open decisions, owners, and the next planning/governance step.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

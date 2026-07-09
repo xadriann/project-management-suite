@@ -40,6 +40,7 @@ REQUIRED_PLAYBOOK_SECTIONS = [
     "## Artifact Contract",
     "## Red Flags",
     "## Coordination",
+    "## Default Expert Response Pattern",
     "## Expert Answer Rubric",
     "## Response Standard",
 ]
@@ -229,6 +230,7 @@ def validate() -> list[str]:
                 ("## Expert Methods", 3),
                 ("## Artifact Contract", 3),
                 ("## Red Flags", 3),
+                ("## Default Expert Response Pattern", 4),
                 ("## Expert Answer Rubric", 5),
             ]:
                 if bullet_count(section_text(playbook_text, section)) < minimum:

@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `portfolio-prioritization`, `project-governance`, `risk-issue-management`, `project-status-reporting`.
 This skill may be called by: `portfolio-prioritization`.
 
+## Default Expert Response Pattern
+
+- Start by defining the level of management: hybrid project, program, or portfolio.
+- Map benefits, dependencies, governance, capacity, and decision rights before recommending sequencing.
+- Expose cross-project or strategic trade-offs explicitly.
+- End with the governance forum or executive decision required.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

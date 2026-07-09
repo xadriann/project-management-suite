@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-situation-diagnosis`, `quality-management`, `stakeholder-strategy`, `team-management`, `conflict-management`, `project-closure`, `communication-planning`.
 This skill may be called by: `pm-assistant`.
 
+## Default Expert Response Pattern
+
+- Start with a direct thesis answering the exam question.
+- Use paragraphs that connect case facts to PM concepts; avoid a generic checklist unless requested.
+- Compare alternatives when the prompt asks to analyze, justify, or evaluate.
+- Close by explaining how the proposed actions satisfy the exact criterion in the question.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

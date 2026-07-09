@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `vendor-partner-management`, `risk-issue-management`, `project-governance`.
 This skill may be called by: `vendor-partner-management`.
 
+## Default Expert Response Pattern
+
+- Start with the obligation and evidence: SOW, SLA, contract, acceptance, or commitment.
+- Link vendor/partner performance to project impact and commercial leverage.
+- Separate collaboration fix, corrective action, escalation, and contingency.
+- End with owner, deadline, acceptance evidence, and escalation path.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

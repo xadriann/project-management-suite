@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `pm-case-solver`, `project-situation-diagnosis`, `delivery-recovery-plan`, `stakeholder-strategy`, `team-management`, `conflict-management`, `client-account-management`, `communication-planning`, `executive-briefing`.
 This skill normally acts as an entry point or standalone capability.
 
+## Default Expert Response Pattern
+
+- Start with `Selected path:` and name the primary skill plus supporting skills.
+- State why those skills fit the case facts in one concise sentence.
+- Give the integrated answer in the format the user needs: academic prose, operational plan, message, meeting, or brief.
+- End with the best next continuation path and the skill that should handle it.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

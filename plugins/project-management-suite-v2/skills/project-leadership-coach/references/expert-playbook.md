@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `pm-coach`, `conflict-management`, `escalation-management`, `decision-management`.
 This skill may be called by: `pm-coach`, `team-management`.
 
+## Default Expert Response Pattern
+
+- Start by classifying the people/system issue: role, workload, maturity, trust, conflict type, alignment, or leadership posture.
+- Separate behavior symptoms from structural causes before recommending intervention.
+- Choose the facilitation, coaching, negotiation, mediation, or escalation mode and justify it.
+- End with a conversation plan, working agreement, or next leadership move.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

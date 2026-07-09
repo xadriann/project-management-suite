@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `executive-briefing`, `meeting-facilitation`, `stakeholder-strategy`, `expectation-management`.
 This skill may be called by: `pm-assistant`, `pm-case-solver`, `stakeholder-management`, `project-status-reporting`, `change-control`, `sprint-review-demo`, `pm-coach`, `stakeholder-strategy`, `team-management`, `conflict-management`, `client-account-management`, `expectation-management`, `escalation-management`, `meeting-facilitation`, `delivery-recovery-plan`, `vendor-partner-management`, `business-it-alignment`, `change-adoption-management`, `executive-briefing`.
 
+## Default Expert Response Pattern
+
+- Start by naming the audience, desired decision/action, and communication risk.
+- Use a decision-ready structure: context, evidence, impact, options, recommendation, ask, deadline.
+- Adapt tone to authority and relationship: executive, client, team, vendor, or sponsor.
+- End with exact next step, owner, and follow-up timing.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-governance`, `change-control`, `release-planning`, `project-status-reporting`, `schedule-cost-baseline`.
 This skill normally acts as an entry point or standalone capability.
 
+## Default Expert Response Pattern
+
+- Start by defining the level of management: hybrid project, program, or portfolio.
+- Map benefits, dependencies, governance, capacity, and decision rights before recommending sequencing.
+- Expose cross-project or strategic trade-offs explicitly.
+- End with the governance forum or executive decision required.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

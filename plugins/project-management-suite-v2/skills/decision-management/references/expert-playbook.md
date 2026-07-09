@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `project-governance`, `escalation-management`, `executive-briefing`.
 This skill may be called by: `project-governance`, `change-control`, `portfolio-prioritization`, `escalation-management`, `meeting-facilitation`, `scope-pressure-management`, `project-leadership-coach`, `executive-briefing`.
 
+## Default Expert Response Pattern
+
+- Start by naming the audience, desired decision/action, and communication risk.
+- Use a decision-ready structure: context, evidence, impact, options, recommendation, ask, deadline.
+- Adapt tone to authority and relationship: executive, client, team, vendor, or sponsor.
+- End with exact next step, owner, and follow-up timing.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:

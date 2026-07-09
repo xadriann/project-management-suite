@@ -40,6 +40,13 @@ Watch for these failure modes and call them out directly when they appear:
 Call these skills when their domain is materially needed: `stakeholder-management`, `communication-planning`, `escalation-management`, `executive-briefing`.
 This skill may be called by: `pm-assistant`, `pm-case-solver`, `stakeholder-management`, `pm-audit`, `project-situation-diagnosis`, `client-account-management`, `expectation-management`, `communication-planning`, `meeting-facilitation`, `scope-pressure-management`, `delivery-recovery-plan`, `business-it-alignment`, `change-adoption-management`, `account-growth-opportunities`.
 
+## Default Expert Response Pattern
+
+- Start with stakeholder/account diagnosis: power, interest, attitude, trust, value, or expectation gap.
+- Identify what each key actor is protecting, risking, or trying to achieve.
+- Translate project facts into the stakeholder's language: financial, operational, adoption, relationship, or strategic value.
+- End with engagement moves, message themes, owners, and timing.
+
 ## Expert Answer Rubric
 
 A response using this skill should pass these checks:
