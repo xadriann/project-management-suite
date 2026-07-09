@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Strategy"
+  short_description: "Stakeholder Strategy guidance"
+  default_prompt: "Use $stakeholder-strategy to help with this stakeholder strategy situation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Case Solver"
+  short_description: "PM Case Solver guidance workflows"
+  default_prompt: "Use $pm-case-solver to help with this pm case solver situation."

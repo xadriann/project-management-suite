@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hybrid Project Management"
+  short_description: "Hybrid Project Management guidance"
+  default_prompt: "Use $hybrid-project-management to help with this hybrid project management situation."

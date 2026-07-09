@@ -1,0 +1,4 @@
+interface:
+  display_name: "Waterfall Initiation"
+  short_description: "Waterfall Initiation guidance"
+  default_prompt: "Use $waterfall-initiation to help with this waterfall initiation situation."

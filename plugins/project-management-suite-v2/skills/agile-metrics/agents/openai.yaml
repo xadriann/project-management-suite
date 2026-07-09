@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agile Metrics"
+  short_description: "Agile Metrics guidance workflows"
+  default_prompt: "Use $agile-metrics to help with this agile metrics situation."

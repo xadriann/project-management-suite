@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Acceptance Management"
+  short_description: "Quality Acceptance Management guidance"
+  default_prompt: "Use $quality-acceptance-management to help with this quality acceptance management situation."

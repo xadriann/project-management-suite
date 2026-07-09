@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Management"
+  short_description: "Quality Management guidance"
+  default_prompt: "Use $quality-management to help with this quality management situation."

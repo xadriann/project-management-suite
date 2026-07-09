@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expectation Management"
+  short_description: "Expectation Management guidance"
+  default_prompt: "Use $expectation-management to help with this expectation management situation."

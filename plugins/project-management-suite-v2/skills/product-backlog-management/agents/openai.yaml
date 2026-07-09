@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Backlog Management"
+  short_description: "Product Backlog Management guidance"
+  default_prompt: "Use $product-backlog-management to help with this product backlog management situation."

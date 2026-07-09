@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Planning"
+  short_description: "Release Planning guidance"
+  default_prompt: "Use $release-planning to help with this release planning situation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Situation Diagnosis"
+  short_description: "Analyze any problematic project or account situation"
+  default_prompt: "Use $project-situation-diagnosis to help with this project situation diagnosis situation."

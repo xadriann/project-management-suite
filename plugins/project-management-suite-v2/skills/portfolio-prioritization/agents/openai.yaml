@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Prioritization"
+  short_description: "Portfolio Prioritization guidance"
+  default_prompt: "Use $portfolio-prioritization to help with this portfolio prioritization situation."

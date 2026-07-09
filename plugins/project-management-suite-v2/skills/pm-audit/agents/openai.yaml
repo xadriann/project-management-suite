@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Audit"
+  short_description: "PM Audit guidance workflows"
+  default_prompt: "Use $pm-audit to help with this pm audit situation."

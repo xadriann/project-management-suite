@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Management"
+  short_description: "Team Management guidance workflows"
+  default_prompt: "Use $team-management to help with this team management situation."

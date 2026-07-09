@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprint Review Demo"
+  short_description: "Sprint Review Demo guidance"
+  default_prompt: "Use $sprint-review-demo to help with this sprint review demo situation."

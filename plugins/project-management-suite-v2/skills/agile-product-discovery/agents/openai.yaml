@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agile Product Discovery"
+  short_description: "Agile Product Discovery guidance"
+  default_prompt: "Use $agile-product-discovery to help with this agile product discovery situation."

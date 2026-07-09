@@ -1,0 +1,4 @@
+interface:
+  display_name: "Schedule Cost Baseline"
+  short_description: "Schedule Cost Baseline guidance"
+  default_prompt: "Use $schedule-cost-baseline to help with this schedule cost baseline situation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Risk Issue Management"
+  short_description: "Risk Issue Management guidance"
+  default_prompt: "Use $risk-issue-management to help with this risk issue management situation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client Account Management"
+  short_description: "Client Account Management guidance"
+  default_prompt: "Use $client-account-management to help with this client account management situation."

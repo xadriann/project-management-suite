@@ -1,0 +1,4 @@
+interface:
+  display_name: "Change Adoption Management"
+  short_description: "Change Adoption Management guidance"
+  default_prompt: "Use $change-adoption-management to help with this change adoption management situation."

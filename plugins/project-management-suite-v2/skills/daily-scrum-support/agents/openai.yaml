@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Scrum Support"
+  short_description: "Daily Scrum Support guidance"
+  default_prompt: "Use $daily-scrum-support to help with this daily scrum support situation."

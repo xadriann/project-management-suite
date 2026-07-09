@@ -1,0 +1,4 @@
+interface:
+  display_name: "Account Growth Opportunities"
+  short_description: "Account Growth Opportunities guidance"
+  default_prompt: "Use $account-growth-opportunities to help with this account growth opportunities situation."

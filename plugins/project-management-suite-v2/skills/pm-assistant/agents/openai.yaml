@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Assistant"
+  short_description: "Orchestrate PM suite skills"
+  default_prompt: "Use $pm-assistant to route and answer this project management situation."

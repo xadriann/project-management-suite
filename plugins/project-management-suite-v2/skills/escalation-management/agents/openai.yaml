@@ -1,0 +1,4 @@
+interface:
+  display_name: "Escalation Management"
+  short_description: "Decide when, how, and to whom to escalate"
+  default_prompt: "Use $escalation-management to help with this escalation management situation."

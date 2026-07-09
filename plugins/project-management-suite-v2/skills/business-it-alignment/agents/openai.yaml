@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business IT Alignment"
+  short_description: "Business IT Alignment guidance"
+  default_prompt: "Use $business-it-alignment to help with this business it alignment situation."

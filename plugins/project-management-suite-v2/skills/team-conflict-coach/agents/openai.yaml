@@ -1,4 +1,0 @@
-interface:
-  display_name: "Team Conflict Coach"
-  short_description: "Team dynamics and conflict help"
-  default_prompt: "Use $team-conflict-coach to handle this team or conflict situation."

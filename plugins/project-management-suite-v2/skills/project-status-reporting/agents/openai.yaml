@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Status Reporting"
+  short_description: "Project Status Reporting guidance"
+  default_prompt: "Use $project-status-reporting to help with this project status reporting situation."

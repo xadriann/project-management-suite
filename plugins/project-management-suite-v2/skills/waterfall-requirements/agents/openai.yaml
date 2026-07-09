@@ -1,0 +1,4 @@
+interface:
+  display_name: "Waterfall Requirements"
+  short_description: "Waterfall Requirements guidance"
+  default_prompt: "Use $waterfall-requirements to help with this waterfall requirements situation."

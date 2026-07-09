@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retrospective Facilitator"
+  short_description: "Retrospective Facilitator guidance"
+  default_prompt: "Use $retrospective-facilitator to help with this retrospective facilitator situation."

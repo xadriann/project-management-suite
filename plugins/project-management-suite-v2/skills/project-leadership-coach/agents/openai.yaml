@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Leadership Coach"
+  short_description: "Project Leadership Coach guidance"
+  default_prompt: "Use $project-leadership-coach to help with this project leadership coach situation."

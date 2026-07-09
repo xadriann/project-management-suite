@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Planning"
+  short_description: "Project Planning guidance"
+  default_prompt: "Use $project-planning to help with this project planning situation."

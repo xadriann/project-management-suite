@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Coach"
+  short_description: "PM Coach guidance workflows"
+  default_prompt: "Use $pm-coach to help with this pm coach situation."

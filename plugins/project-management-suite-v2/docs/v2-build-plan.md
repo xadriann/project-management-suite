@@ -16,13 +16,7 @@ Rebuild the suite from scratch instead of regenerating many similar skills. V2 s
 
 ## Proposed V2 Core
 
-1. `project-situation-router`: classify the user's situation, ask only useful context questions, and route to the right specialist skill.
-2. `pm-case-answerer`: produce academic case-study answers with theory, case evidence, justification, and polished prose.
-3. `delivery-diagnosis`: diagnose delivery, scope, schedule, cost, quality, risk, and governance problems.
-4. `stakeholder-account-strategy`: handle stakeholder resistance, executive influence, client/account health, churn, QBRs, and growth opportunities.
-5. `team-conflict-coach`: handle team dynamics, Tuckman stages, role clarity, workload, motivation, conflict, and mediation.
-6. `meeting-message-builder`: prepare steering committees, difficult conversations, escalations, emails, executive briefs, and client updates.
-7. `humanize-writing`: final pass for anything that will be sent, submitted, delivered, or shown to someone else.
+The V2 core is the canonical skill list requested by the user. The main orchestrator is `pm-assistant`.
 
 ## First Test Cases
 
@@ -33,19 +27,61 @@ Rebuild the suite from scratch instead of regenerating many similar skills. V2 s
 
 ## Build Order
 
-1. Created `humanize-writing` because other skills will call it.
-2. Created `pm-case-answerer` with case-answer reference patterns.
-3. Created `project-situation-router` with explicit routing rules.
-4. Created the four operational specialist skills: `delivery-diagnosis`, `stakeholder-account-strategy`, `team-conflict-coach`, and `meeting-message-builder`.
-5. Added references/templates only where repeated output needs consistency.
-6. Validated every skill and the plugin before pushing.
+1. Replaced the experimental V2 skill set with the canonical list.
+2. Renamed the main orchestrator to `pm-assistant`.
+3. Initialized every canonical skill with `skill-creator/init_skill.py`.
+4. Added `agents/openai.yaml` and `references/coordination.md` to every skill.
+5. Added the canonical relationship map in `docs/skill-call-map.md`.
+6. Validate every skill and the plugin before pushing.
 
-## Current V2 Skill Set
+## Current V2 Canonical Skill Set
 
-- `project-situation-router`
-- `pm-case-answerer`
-- `delivery-diagnosis`
-- `stakeholder-account-strategy`
-- `team-conflict-coach`
-- `meeting-message-builder`
-- `humanize-writing`
+- `pm-assistant`
+- `pm-case-solver`
+- `project-charter`
+- `stakeholder-management`
+- `project-planning`
+- `risk-issue-management`
+- `project-governance`
+- `project-status-reporting`
+- `change-control`
+- `project-closure`
+- `waterfall-initiation`
+- `waterfall-requirements`
+- `wbs-scope-management`
+- `schedule-cost-baseline`
+- `quality-acceptance-management`
+- `procurement-vendor-management`
+- `agile-product-discovery`
+- `product-backlog-management`
+- `sprint-planning`
+- `daily-scrum-support`
+- `sprint-review-demo`
+- `retrospective-facilitator`
+- `agile-metrics`
+- `release-planning`
+- `hybrid-project-management`
+- `program-management`
+- `portfolio-prioritization`
+- `pm-audit`
+- `pm-coach`
+- `project-situation-diagnosis`
+- `quality-management`
+- `stakeholder-strategy`
+- `team-management`
+- `conflict-management`
+- `client-account-management`
+- `expectation-management`
+- `escalation-management`
+- `communication-planning`
+- `decision-management`
+- `meeting-facilitation`
+- `risk-issue-action-management`
+- `scope-pressure-management`
+- `delivery-recovery-plan`
+- `vendor-partner-management`
+- `business-it-alignment`
+- `change-adoption-management`
+- `project-leadership-coach`
+- `account-growth-opportunities`
+- `executive-briefing`

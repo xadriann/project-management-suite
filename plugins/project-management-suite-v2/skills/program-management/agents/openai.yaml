@@ -1,0 +1,4 @@
+interface:
+  display_name: "Program Management"
+  short_description: "Program Management guidance"
+  default_prompt: "Use $program-management to help with this program management situation."

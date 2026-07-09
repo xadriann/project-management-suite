@@ -1,4 +1,0 @@
-interface:
-  display_name: "Project Situation Router"
-  short_description: "Route project situations to skills"
-  default_prompt: "Use $project-situation-router to classify this project situation and pick the right next skill."

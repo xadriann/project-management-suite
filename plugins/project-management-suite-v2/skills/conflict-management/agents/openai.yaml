@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conflict Management"
+  short_description: "Conflict Management guidance"
+  default_prompt: "Use $conflict-management to help with this conflict management situation."

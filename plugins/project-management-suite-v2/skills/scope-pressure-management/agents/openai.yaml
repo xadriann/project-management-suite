@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scope Pressure Management"
+  short_description: "Scope Pressure Management guidance"
+  default_prompt: "Use $scope-pressure-management to help with this scope pressure management situation."

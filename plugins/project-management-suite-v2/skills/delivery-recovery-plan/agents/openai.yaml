@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delivery Recovery Plan"
+  short_description: "Delivery Recovery Plan guidance"
+  default_prompt: "Use $delivery-recovery-plan to help with this delivery recovery plan situation."

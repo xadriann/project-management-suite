@@ -1,0 +1,4 @@
+interface:
+  display_name: "WBS Scope Management"
+  short_description: "WBS Scope Management guidance"
+  default_prompt: "Use $wbs-scope-management to help with this wbs scope management situation."

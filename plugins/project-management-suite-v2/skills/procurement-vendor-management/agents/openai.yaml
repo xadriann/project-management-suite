@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procurement Vendor Management"
+  short_description: "Procurement Vendor Management guidance"
+  default_prompt: "Use $procurement-vendor-management to help with this procurement vendor management situation."

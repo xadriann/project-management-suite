@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Management"
+  short_description: "Stakeholder Management guidance"
+  default_prompt: "Use $stakeholder-management to help with this stakeholder management situation."

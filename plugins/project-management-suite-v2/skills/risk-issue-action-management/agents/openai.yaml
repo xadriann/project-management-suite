@@ -1,0 +1,4 @@
+interface:
+  display_name: "Risk Issue Action Management"
+  short_description: "Risk Issue Action Management guidance"
+  default_prompt: "Use $risk-issue-action-management to help with this risk issue action management situation."

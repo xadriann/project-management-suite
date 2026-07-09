@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprint Planning"
+  short_description: "Sprint Planning guidance workflows"
+  default_prompt: "Use $sprint-planning to help with this sprint planning situation."

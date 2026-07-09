@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vendor Partner Management"
+  short_description: "Vendor Partner Management guidance"
+  default_prompt: "Use $vendor-partner-management to help with this vendor partner management situation."
