@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Account Strategy"
+  short_description: "Stakeholder and account strategy"
+  default_prompt: "Use $stakeholder-account-strategy to handle this stakeholder or account situation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize Writing"
+  short_description: "Polish text for human readers"
+  default_prompt: "Use $humanize-writing to polish this text before I send it."

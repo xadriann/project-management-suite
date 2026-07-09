@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Case Answerer"
+  short_description: "Academic PM case answer support"
+  default_prompt: "Use $pm-case-answerer to answer this project management case study."

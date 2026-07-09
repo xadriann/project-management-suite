@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meeting Message Builder"
+  short_description: "Build meetings, messages, briefs"
+  default_prompt: "Use $meeting-message-builder to prepare this meeting, message, or executive brief."

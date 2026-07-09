@@ -33,9 +33,19 @@ Rebuild the suite from scratch instead of regenerating many similar skills. V2 s
 
 ## Build Order
 
-1. Create `humanize-writing` because other skills will call it.
-2. Create `pm-case-answerer` and test it against the InventoryMax and ERP cases.
-3. Create `project-situation-router` with explicit routing rules.
-4. Create the four operational specialist skills.
-5. Add references/templates only where repeated output needs consistency.
-6. Validate every skill and the plugin before pushing.
+1. Created `humanize-writing` because other skills will call it.
+2. Created `pm-case-answerer` with case-answer reference patterns.
+3. Created `project-situation-router` with explicit routing rules.
+4. Created the four operational specialist skills: `delivery-diagnosis`, `stakeholder-account-strategy`, `team-conflict-coach`, and `meeting-message-builder`.
+5. Added references/templates only where repeated output needs consistency.
+6. Validated every skill and the plugin before pushing.
+
+## Current V2 Skill Set
+
+- `project-situation-router`
+- `pm-case-answerer`
+- `delivery-diagnosis`
+- `stakeholder-account-strategy`
+- `team-conflict-coach`
+- `meeting-message-builder`
+- `humanize-writing`

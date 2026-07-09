@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delivery Diagnosis"
+  short_description: "Diagnose delivery and control risks"
+  default_prompt: "Use $delivery-diagnosis to diagnose this project delivery problem."
