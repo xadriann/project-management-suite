@@ -1,15 +1,15 @@
 {
   "name": "project-management-suite-v2",
-  "version": "0.3.0",
-  "description": "Project Management Suite V2 with the canonical skill set and pm-assistant orchestrator.",
+  "version": "0.4.0",
+  "description": "Project Management Suite V2 with expert playbooks for every canonical skill and pm-assistant orchestration.",
   "author": {
     "name": "Xabs"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Project Management Suite V2",
-    "shortDescription": "Canonical PM skills with pm-assistant orchestration.",
-    "longDescription": "Project Management Suite V2 contains the canonical project, agile, waterfall, stakeholder, team, account, governance, quality, risk, recovery, communication, and executive briefing skills. The main orchestrator is pm-assistant.",
+    "shortDescription": "Expert PM skills with pm-assistant orchestration.",
+    "longDescription": "Project Management Suite V2 contains expert-level skills for project and account management across waterfall, agile, hybrid delivery, governance, stakeholder strategy, team and conflict management, quality, risks, recovery, communication, and executive briefing. Each skill includes a specialist expert playbook.",
     "developerName": "Xabs",
     "category": "Productivity",
     "capabilities": [

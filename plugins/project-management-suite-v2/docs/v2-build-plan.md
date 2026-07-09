@@ -85,3 +85,8 @@ The V2 core is the canonical skill list requested by the user. The main orchestr
 - `project-leadership-coach`
 - `account-growth-opportunities`
 - `executive-briefing`
+## Expert Playbook Pass
+
+- Added `references/expert-playbook.md` to every canonical skill.
+- Rewrote every `SKILL.md` around expert role, operating workflow, context questions, outputs, coordination, and expert quality bar.
+- Bumped plugin version to `0.4.0`.

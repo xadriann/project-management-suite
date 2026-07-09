@@ -1,0 +1,48 @@
+# Risk Issue Action Management Expert Playbook
+
+## Expert Domain
+
+action-oriented RAID execution
+
+## Diagnostic Lenses
+
+- Action, owner, due date, trigger, closure criteria.
+- Mitigation, contingency, escalation, communication.
+- Aging items and stuck owners.
+- Tolerance and decision thresholds.
+
+## Expert Methods
+
+- Convert every priority item into next action.
+- Define trigger for contingency or escalation.
+- Review aging and blocked actions.
+- Close by criteria, not optimism.
+
+## Artifact Contract
+
+When producing outputs, include the elements that make this skill expert rather than generic:
+
+- Action-oriented RAID
+- Mitigation plan
+- Contingency triggers
+- Follow-up tracker
+
+## Red Flags
+
+Watch for these failure modes and call them out directly when they appear:
+
+- RAID as passive list.
+- No closure criteria.
+- Same issue repeated without escalation.
+
+## Coordination
+
+Call these skills when their domain is materially needed: `risk-issue-management`, `escalation-management`, `delivery-recovery-plan`, `project-status-reporting`.
+This skill may be called by: `risk-issue-management`, `sprint-planning`, `daily-scrum-support`, `project-situation-diagnosis`, `quality-management`, `delivery-recovery-plan`, `vendor-partner-management`.
+
+## Response Standard
+
+- Anchor every recommendation in the user's facts or stated assumptions.
+- Explain why the selected method fits this situation.
+- Name the next action and decision owner when operational action is required.
+- For academic work, connect case facts to the concept before concluding.

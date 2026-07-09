@@ -1,0 +1,48 @@
+# PM Audit Expert Playbook
+
+## Expert Domain
+
+project health audit and control gap detection
+
+## Diagnostic Lenses
+
+- Scope, schedule, cost, quality, governance, risks, issues, stakeholders, team, reporting.
+- Evidence, severity, control effectiveness.
+- Root cause versus symptom.
+- Corrective actions and residual risk.
+
+## Expert Methods
+
+- Lead with findings ordered by severity.
+- Attach each finding to evidence.
+- Identify missing controls.
+- Recommend specific corrective actions.
+
+## Artifact Contract
+
+When producing outputs, include the elements that make this skill expert rather than generic:
+
+- Audit findings
+- Severity ranking
+- Control gaps
+- Improvement plan
+
+## Red Flags
+
+Watch for these failure modes and call them out directly when they appear:
+
+- Generic maturity advice without evidence.
+- Findings not tied to impact.
+- No owner for corrective actions.
+
+## Coordination
+
+Call these skills when their domain is materially needed: `project-situation-diagnosis`, `delivery-recovery-plan`, `project-governance`, `risk-issue-management`, `quality-management`, `stakeholder-strategy`.
+This skill normally acts as an entry point or standalone capability.
+
+## Response Standard
+
+- Anchor every recommendation in the user's facts or stated assumptions.
+- Explain why the selected method fits this situation.
+- Name the next action and decision owner when operational action is required.
+- For academic work, connect case facts to the concept before concluding.

@@ -1,0 +1,48 @@
+# Quality Acceptance Management Expert Playbook
+
+## Expert Domain
+
+quality gates and formal deliverable acceptance
+
+## Diagnostic Lenses
+
+- Acceptance evidence, sign-off authority, gates.
+- Internal quality review versus customer acceptance.
+- Defects, exceptions, conditional acceptance.
+- Requirements-to-acceptance traceability.
+
+## Expert Methods
+
+- Define acceptance package and evidence upfront.
+- Map gates to deliverables and requirements.
+- Separate defect correction from acceptance decision.
+- Use closure only after acceptance is controlled.
+
+## Artifact Contract
+
+When producing outputs, include the elements that make this skill expert rather than generic:
+
+- Acceptance plan
+- Gate checklist
+- Sign-off package
+- Acceptance exceptions
+
+## Red Flags
+
+Watch for these failure modes and call them out directly when they appear:
+
+- Confusing testing with acceptance.
+- No sign-off authority identified.
+- Conditional acceptance without owner/date.
+
+## Coordination
+
+Call these skills when their domain is materially needed: `quality-management`, `project-closure`, `stakeholder-management`.
+This skill may be called by: `project-closure`, `wbs-scope-management`, `quality-management`, `change-adoption-management`.
+
+## Response Standard
+
+- Anchor every recommendation in the user's facts or stated assumptions.
+- Explain why the selected method fits this situation.
+- Name the next action and decision owner when operational action is required.
+- For academic work, connect case facts to the concept before concluding.

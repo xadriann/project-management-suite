@@ -1,0 +1,48 @@
+# Account Growth Opportunities Expert Playbook
+
+## Expert Domain
+
+account expansion and opportunity discovery
+
+## Diagnostic Lenses
+
+- Client pains, value delivered, adjacent needs.
+- Trust level and timing.
+- Risk-to-opportunity conversion.
+- Commercial narrative tied to outcomes.
+
+## Expert Methods
+
+- Identify opportunities from delivery learning.
+- Validate trust before proposing expansion.
+- Frame growth as client value.
+- Define next account action.
+
+## Artifact Contract
+
+When producing outputs, include the elements that make this skill expert rather than generic:
+
+- Opportunity map
+- Growth hypothesis
+- Value narrative
+- Next account action
+
+## Red Flags
+
+Watch for these failure modes and call them out directly when they appear:
+
+- Upsell before trust is stable.
+- Opportunity not tied to client outcome.
+- Ignoring procurement/budget timing.
+
+## Coordination
+
+Call these skills when their domain is materially needed: `client-account-management`, `stakeholder-strategy`, `executive-briefing`.
+This skill may be called by: `client-account-management`.
+
+## Response Standard
+
+- Anchor every recommendation in the user's facts or stated assumptions.
+- Explain why the selected method fits this situation.
+- Name the next action and decision owner when operational action is required.
+- For academic work, connect case facts to the concept before concluding.

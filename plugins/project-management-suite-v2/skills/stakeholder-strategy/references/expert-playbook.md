@@ -1,0 +1,48 @@
+# Stakeholder Strategy Expert Playbook
+
+## Expert Domain
+
+stakeholder influence, resistance, and political strategy
+
+## Diagnostic Lenses
+
+- Power, interest, influence, attitude, motivations, fears.
+- Alliances and informal networks.
+- Resistance type: rational, political, emotional, informational.
+- Message fit by stakeholder.
+
+## Expert Methods
+
+- Assume resistance has a reason.
+- Move stakeholders one step, not from blocker to champion instantly.
+- Use data, involvement, governance, or sponsor influence appropriately.
+- Prepare stakeholder-specific messages.
+
+## Artifact Contract
+
+When producing outputs, include the elements that make this skill expert rather than generic:
+
+- Influence map
+- Resistance strategy
+- Stakeholder messages
+- Engagement plan
+
+## Red Flags
+
+Watch for these failure modes and call them out directly when they appear:
+
+- Resistance dismissed as irrational.
+- Same message for every stakeholder.
+- Public confrontation of high-power resistor.
+
+## Coordination
+
+Call these skills when their domain is materially needed: `stakeholder-management`, `communication-planning`, `escalation-management`, `executive-briefing`.
+This skill may be called by: `pm-assistant`, `pm-case-solver`, `stakeholder-management`, `pm-audit`, `project-situation-diagnosis`, `client-account-management`, `expectation-management`, `communication-planning`, `meeting-facilitation`, `scope-pressure-management`, `delivery-recovery-plan`, `business-it-alignment`, `change-adoption-management`, `account-growth-opportunities`.
+
+## Response Standard
+
+- Anchor every recommendation in the user's facts or stated assumptions.
+- Explain why the selected method fits this situation.
+- Name the next action and decision owner when operational action is required.
+- For academic work, connect case facts to the concept before concluding.
