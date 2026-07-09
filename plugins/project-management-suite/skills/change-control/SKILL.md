@@ -43,7 +43,9 @@ Ask as many of these as needed:
 ## Coordination With Other Skills
 
 Call these skills when their domain is needed: scope-pressure-management, decision-management, quality-management, communication-planning.
-This skill may be called by: waterfall-requirements, wbs-scope-management, hybrid-project-management, expectation-management, scope-pressure-management.
+This skill may be called by: project-situation-advisor, waterfall-requirements, wbs-scope-management, hybrid-project-management, expectation-management, scope-pressure-management.
+
+
 
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.

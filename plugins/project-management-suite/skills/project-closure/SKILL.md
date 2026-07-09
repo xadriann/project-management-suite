@@ -43,7 +43,9 @@ Ask as many of these as needed:
 ## Coordination With Other Skills
 
 Call these skills when their domain is needed: quality-acceptance-management, project-status-reporting, client-account-management, change-adoption-management.
-This skill may be called by: quality-acceptance-management.
+This skill may be called by: project-situation-advisor, quality-acceptance-management.
+
+
 
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.

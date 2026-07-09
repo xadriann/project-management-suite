@@ -5,7 +5,7 @@
 - Category: Orchestration
 - Priority: P0
 - Purpose: Main entry point for any real project, account, team, stakeholder, delivery, conflict, or academic case situation. It diagnoses the domains involved, asks for missing context, calls the relevant specialist skills, and returns an integrated answer.
-- Calls: project-situation-diagnosis, pm-case-solver, conflict-management, stakeholder-strategy, team-management, quality-management, communication-planning, client-account-management, delivery-recovery-plan, executive-briefing, humanize-writing
+- Calls: pm-case-solver, project-situation-diagnosis, project-charter, stakeholder-management, project-planning, risk-issue-management, project-governance, project-status-reporting, change-control, project-closure, waterfall-initiation, waterfall-requirements, wbs-scope-management, schedule-cost-baseline, quality-acceptance-management, procurement-vendor-management, agile-product-discovery, product-backlog-management, sprint-planning, daily-scrum-support, sprint-review-demo, retrospective-facilitator, agile-metrics, release-planning, hybrid-project-management, program-management, portfolio-prioritization, pm-audit, pm-coach, quality-management, stakeholder-strategy, team-management, conflict-management, client-account-management, expectation-management, escalation-management, communication-planning, decision-management, meeting-facilitation, risk-issue-action-management, scope-pressure-management, delivery-recovery-plan, vendor-partner-management, business-it-alignment, change-adoption-management, project-leadership-coach, account-growth-opportunities, executive-briefing, humanize-writing
 
 ## pm-case-solver
 

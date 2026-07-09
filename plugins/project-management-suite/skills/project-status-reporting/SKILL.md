@@ -43,7 +43,9 @@ Ask as many of these as needed:
 ## Coordination With Other Skills
 
 Call these skills when their domain is needed: executive-briefing, risk-issue-management, communication-planning, humanize-writing.
-This skill may be called by: risk-issue-management, project-governance, project-closure, schedule-cost-baseline, agile-metrics, release-planning, program-management, pm-audit, communication-planning, risk-issue-action-management, executive-briefing.
+This skill may be called by: project-situation-advisor, risk-issue-management, project-governance, project-closure, schedule-cost-baseline, agile-metrics, release-planning, program-management, pm-audit, communication-planning, risk-issue-action-management, executive-briefing.
+
+
 
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.

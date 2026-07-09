@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const pluginRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 const skills = [
-  ["project-situation-advisor", "Orchestration", "P0", "Main entry point for any real project, account, team, stakeholder, delivery, conflict, or academic case situation. It diagnoses the domains involved, asks for missing context, calls the relevant specialist skills, and returns an integrated answer.", ["project-situation-diagnosis", "pm-case-solver", "conflict-management", "stakeholder-strategy", "team-management", "quality-management", "communication-planning", "client-account-management", "delivery-recovery-plan", "executive-briefing", "humanize-writing"]],
+  ["project-situation-advisor", "Orchestration", "P0", "Main entry point for any real project, account, team, stakeholder, delivery, conflict, or academic case situation. It diagnoses the domains involved, asks for missing context, calls the relevant specialist skills, and returns an integrated answer.", ["pm-case-solver", "project-situation-diagnosis", "project-charter", "stakeholder-management", "project-planning", "risk-issue-management", "project-governance", "project-status-reporting", "change-control", "project-closure", "waterfall-initiation", "waterfall-requirements", "wbs-scope-management", "schedule-cost-baseline", "quality-acceptance-management", "procurement-vendor-management", "agile-product-discovery", "product-backlog-management", "sprint-planning", "daily-scrum-support", "sprint-review-demo", "retrospective-facilitator", "agile-metrics", "release-planning", "hybrid-project-management", "program-management", "portfolio-prioritization", "pm-audit", "pm-coach", "quality-management", "stakeholder-strategy", "team-management", "conflict-management", "client-account-management", "expectation-management", "escalation-management", "communication-planning", "decision-management", "meeting-facilitation", "risk-issue-action-management", "scope-pressure-management", "delivery-recovery-plan", "vendor-partner-management", "business-it-alignment", "change-adoption-management", "project-leadership-coach", "account-growth-opportunities", "executive-briefing", "humanize-writing"]],
   ["pm-case-solver", "Academic", "P0", "Solve master's-level case studies, exams, and assignments about project management, agile, waterfall, quality, stakeholders, teams, conflicts, governance, account management, and leadership with an academically defensible structure.", ["project-situation-diagnosis", "conflict-management", "stakeholder-strategy", "team-management", "quality-management", "project-governance", "executive-briefing", "humanize-writing"]],
   ["project-charter", "Base", "P0", "Define project vision, objectives, initial scope, stakeholders, constraints, assumptions, success criteria, and business case.", ["stakeholder-management", "project-governance", "project-planning", "quality-management"]],
   ["stakeholder-management", "Base", "P0", "Identify stakeholders, power and interest, expectations, communication strategy, and influence needs.", ["stakeholder-strategy", "communication-planning", "expectation-management"]],
@@ -122,6 +122,70 @@ function skillBody(skill) {
         "When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft."
       ].join("\n");
 
+  const advisorRouting = skill.name === "project-situation-advisor"
+    ? `
+## Routing Protocol
+
+Before answering, classify the request and state the selected specialist skills with a short reason. Use this sequence:
+
+1. Identify the output mode:
+   - Academic case answer -> call \`pm-case-solver\`.
+   - Real operational next steps -> call \`project-situation-diagnosis\` plus the relevant domain skills.
+   - Executive/client-facing communication -> call \`executive-briefing\`, \`communication-planning\`, and finally \`humanize-writing\`.
+   - Meeting preparation -> call \`meeting-facilitation\` and \`communication-planning\`.
+   - Final text to send, submit, deliver, or show -> call \`humanize-writing\`.
+
+2. Route by signals in the user's case:
+   - Project start, vision, business case, initial scope -> \`project-charter\`, \`waterfall-initiation\`.
+   - Requirements, traceability, acceptance criteria, functional/non-functional scope -> \`waterfall-requirements\`, \`quality-management\`, \`business-it-alignment\`.
+   - WBS, work packages, deliverables, scope baseline -> \`wbs-scope-management\`, \`project-planning\`.
+   - Schedule, cost, budget, critical path, baseline, delay -> \`schedule-cost-baseline\`, \`project-status-reporting\`.
+   - Risks, issues, assumptions, dependencies, RAID, blockers -> \`risk-issue-management\`, \`risk-issue-action-management\`.
+   - Governance, steering committee, RACI, decisions, escalation -> \`project-governance\`, \`decision-management\`, \`escalation-management\`.
+   - Status report, RAG, progress, blockers, next milestones -> \`project-status-reporting\`, \`executive-briefing\`.
+   - Change requests, scope creep, unapproved requests -> \`change-control\`, \`scope-pressure-management\`, \`expectation-management\`.
+   - Closure, formal acceptance, lessons learned, documentation archive, handover, release resources -> \`project-closure\`, \`quality-acceptance-management\`, \`project-status-reporting\`, \`change-adoption-management\`.
+   - Procurement, vendors, SLAs, contracts, RFPs -> \`procurement-vendor-management\`, \`vendor-partner-management\`.
+   - Product discovery, MVP, hypotheses, outcomes -> \`agile-product-discovery\`.
+   - Backlog, epics, stories, acceptance criteria, prioritization -> \`product-backlog-management\`.
+   - Sprint goal, capacity, selected stories -> \`sprint-planning\`.
+   - Daily blockers, impediments, coordination -> \`daily-scrum-support\`, \`risk-issue-action-management\`.
+   - Sprint review, demo, increment, feedback -> \`sprint-review-demo\`.
+   - Retrospective, improvement actions, team patterns -> \`retrospective-facilitator\`.
+   - Velocity, burndown, burnup, lead time, cycle time -> \`agile-metrics\`.
+   - Release roadmap, dates, capacity, dependencies -> \`release-planning\`.
+   - Hybrid delivery, waterfall governance with agile execution -> \`hybrid-project-management\`.
+   - Multiple related projects, benefits, cross-project dependencies -> \`program-management\`.
+   - Portfolio value/cost/risk/capacity prioritization -> \`portfolio-prioritization\`.
+   - Project audit or health check -> \`pm-audit\`, \`project-situation-diagnosis\`.
+   - PM coaching, pressure, posture, difficult conversations -> \`pm-coach\`, \`project-leadership-coach\`.
+   - Quality, defects, Definition of Done, reviews, tests -> \`quality-management\`, \`quality-acceptance-management\`.
+   - Stakeholder resistance, influence, power/interest -> \`stakeholder-management\`, \`stakeholder-strategy\`.
+   - Team roles, workload, motivation, Tuckman, collaboration -> \`team-management\`.
+   - Conflict, mediation, negotiation, tension -> \`conflict-management\`.
+   - Client relationship, satisfaction, churn, QBR, account plan -> \`client-account-management\`.
+   - Misaligned expectations, promises, reality gaps -> \`expectation-management\`.
+   - Business/IT misunderstanding or value translation -> \`business-it-alignment\`.
+   - Adoption, users, training, champions, transition -> \`change-adoption-management\`.
+   - Account expansion, renewal, growth narrative -> \`account-growth-opportunities\`.
+
+3. If several skills apply, do not dump every skill. Select the 2-6 skills that materially improve the answer and explain why.
+
+## Next-Step Protocol
+
+After the first answer, continue by asking what the user wants next and offer concrete paths:
+
+- "Turn this into a final academic answer" -> use \`pm-case-solver\` and \`humanize-writing\`.
+- "Create an operational closure checklist" -> use \`project-closure\` and \`risk-issue-action-management\`.
+- "Prepare the final client report" -> use \`project-status-reporting\`, \`executive-briefing\`, \`communication-planning\`, and \`humanize-writing\`.
+- "Prepare the closeout meeting" -> use \`meeting-facilitation\`, \`project-closure\`, and \`communication-planning\`.
+- "Capture lessons learned" -> use \`project-closure\`, \`retrospective-facilitator\`, and \`quality-management\`.
+- "Plan handover/adoption" -> use \`change-adoption-management\`, \`quality-acceptance-management\`, and \`communication-planning\`.
+
+For academic cases, keep the answer in prose unless the user asks for tables or operational artifacts.
+`
+    : "";
+
   const yamlDescription = `${skill.description} Use when the user asks for ${skill.category.toLowerCase()} support, project/account advice, an academic case answer, an operational plan, a meeting/email/report, or a decision-ready recommendation.`;
 
   return `---
@@ -159,6 +223,8 @@ ${list(expectedOutputs(skill))}
 ${coordination}
 ${inbound}
 
+${advisorRouting}
+
 ${humanizeRule}
 
 ## Quality Bar
@@ -173,7 +239,7 @@ ${humanizeRule}
 
 const manifest = {
   name: "project-management-suite",
-  version: "0.1.0",
+  version: "0.1.1",
   description: "A project, delivery, stakeholder, account, and leadership management suite for Codex.",
   author: {
     name: "Xabs"

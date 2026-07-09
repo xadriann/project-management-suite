@@ -43,7 +43,9 @@ Ask as many of these as needed:
 ## Coordination With Other Skills
 
 Call these skills when their domain is needed: portfolio-prioritization, risk-issue-management, project-status-reporting, executive-briefing.
-This skill normally acts as an entry point or standalone capability.
+This skill may be called by: project-situation-advisor.
+
+
 
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.

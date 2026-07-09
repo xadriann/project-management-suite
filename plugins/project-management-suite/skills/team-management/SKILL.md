@@ -45,6 +45,8 @@ Ask as many of these as needed:
 Call these skills when their domain is needed: conflict-management, meeting-facilitation, project-governance, retrospective-facilitator.
 This skill may be called by: project-situation-advisor, pm-case-solver, sprint-planning, daily-scrum-support, retrospective-facilitator, agile-metrics, project-situation-diagnosis, quality-management, conflict-management.
 
+
+
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.
 

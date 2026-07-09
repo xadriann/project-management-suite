@@ -43,7 +43,9 @@ Ask as many of these as needed:
 ## Coordination With Other Skills
 
 Call these skills when their domain is needed: meeting-facilitation, project-status-reporting, decision-management, escalation-management.
-This skill may be called by: pm-case-solver, project-charter, project-planning, waterfall-initiation, hybrid-project-management, pm-audit, team-management, escalation-management, decision-management, meeting-facilitation.
+This skill may be called by: project-situation-advisor, pm-case-solver, project-charter, project-planning, waterfall-initiation, hybrid-project-management, pm-audit, team-management, escalation-management, decision-management, meeting-facilitation.
+
+
 
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.

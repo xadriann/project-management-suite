@@ -45,6 +45,8 @@ Ask as many of these as needed:
 Call these skills when their domain is needed: risk-issue-management, stakeholder-management, team-management, conflict-management, delivery-recovery-plan.
 This skill may be called by: project-situation-advisor, pm-case-solver, pm-audit, delivery-recovery-plan.
 
+
+
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.
 

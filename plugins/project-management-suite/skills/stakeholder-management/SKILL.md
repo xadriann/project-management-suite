@@ -43,7 +43,9 @@ Ask as many of these as needed:
 ## Coordination With Other Skills
 
 Call these skills when their domain is needed: stakeholder-strategy, communication-planning, expectation-management.
-This skill may be called by: project-charter, waterfall-initiation, project-situation-diagnosis, stakeholder-strategy.
+This skill may be called by: project-situation-advisor, project-charter, waterfall-initiation, project-situation-diagnosis, stakeholder-strategy.
+
+
 
 ## Final-Output Rule
 When the output is ready to send, submit, deliver, publish, or show to people other than the user, call `humanize-writing` for a final audience-aware polish unless the user explicitly wants a rough/internal draft.
